@@ -1,5 +1,5 @@
 {
-  "last_successful_refresh": "2026-12-03T10:46:36Z",
+  "last_successful_refresh": "2026-12-03T10:48:18Z",
   "articles": [
     {
       "id": "003de3853e151b00f646dadc",
@@ -1331,18 +1331,6 @@
       "date_basis": "published",
       "excerpt": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
       "category": "technology",
-      "language": "en"
-    },
-    {
-      "id": "097753553a5d32c04458a79a",
-      "title": "Canadian FM: We’re entering this new world in a position of strength",
-      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss",
-      "original_url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss",
-      "source": "al-jazeera",
-      "published_at": "2026-11-29T16:04:53Z",
-      "date_basis": "published",
-      "excerpt": "Canada's finance minister says his country is building bridges abroad, as US trade war drags on",
-      "category": "world",
       "language": "en"
     },
     {
@@ -7680,18 +7668,6 @@
       "excerpt": "The Bangchak refinery blast in Sukhumvit Soi 62 of Bangkok this week, while resulting in at least four critically injured people, was thankfully contained quickly before getting more seriously out of hand.",
       "category": "southeast-asia",
       "language": "en"
-    },
-    {
-      "id": "3568a194d8aa6e70fa2619a6",
-      "title": "В Санкт-Петербурге за два дня выявили три случая заражения оспой обезьян",
-      "url": "https://meduza.io/news/2026/11/27/v-sankt-peterburge-za-dva-dnya-vyyavili-tri-sluchaya-zarazheniya-ospoy-obezyan",
-      "original_url": "https://meduza.io/news/2026/11/27/v-sankt-peterburge-za-dva-dnya-vyyavili-tri-sluchaya-zarazheniya-ospoy-obezyan",
-      "source": "meduza",
-      "published_at": "2026-11-27T20:50:44Z",
-      "date_basis": "published",
-      "excerpt": "В Санкт-Петербурге 27 ноября зарегистрирован новый случай заболевания оспой обезьян. Об этом пишет «Фонтанка».",
-      "category": "russia-ukraine",
-      "language": "ru"
     },
     {
       "id": "35706fa0045bfa7dc58bff08",
@@ -19334,6 +19310,18 @@
       "language": "en"
     },
     {
+      "id": "8d1baa9ef3abd762b7b9417b",
+      "title": "Anthropic says study shows its users are as happy as non-AI users",
+      "url": "https://www.aljazeera.com/economy/2026/12/3/ai-users-as-satisfied-with-life-as-general-public-anthropic-study-says?traffic_source=rss",
+      "original_url": "https://www.aljazeera.com/economy/2026/12/3/ai-users-as-satisfied-with-life-as-general-public-anthropic-study-says?traffic_source=rss",
+      "source": "al-jazeera",
+      "published_at": "2026-12-03T03:50:29Z",
+      "date_basis": "published",
+      "excerpt": "Claude users who engage with AI intentionally report greater wellbeing, study finds.",
+      "category": "world",
+      "language": "en"
+    },
+    {
       "id": "8d28e0213088c48f6a387055",
       "title": "Fancy a taste of Mint 27? It's just gone into testing – and its Wayland session has graduated",
       "url": "https://www.theregister.com/software/2026/12/01/fancy-a-taste-of-mint-27-its-just-gone-into-testing-and-its-wayland-session-has-graduated/5313426",
@@ -26219,6 +26207,18 @@
       "date_basis": "published",
       "excerpt": "Experts told Reuters that U.S. companies are trying to avoid Russian diesel, as banks would be reluctant to finance deals and as legal questions remain over ​whether Trump's waiver is enough to overrule the law banning U.S. imports of Russian ​oil since 2022.",
       "category": "russia-ukraine",
+      "language": "en"
+    },
+    {
+      "id": "bf19b2b49d27fbf7e7059eb5",
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "original_url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "source": "verge",
+      "published_at": "2026-12-03T10:28:30Z",
+      "date_basis": "published",
+      "excerpt": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google,…",
+      "category": "technology",
       "language": "en"
     },
     {
