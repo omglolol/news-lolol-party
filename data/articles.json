@@ -1,5 +1,5 @@
 {
-  "last_successful_refresh": "2026-12-09T15:18:05Z",
+  "last_successful_refresh": "2026-12-09T15:21:15Z",
   "articles": [
     {
       "id": "0050ec4d90ef376c13ab991c",
@@ -2174,18 +2174,6 @@
       "language": "en"
     },
     {
-      "id": "10bde8b625e63a04e6f2a463",
-      "title": "ERR Ukrainas: kassid ja kits Lenotška hoiavad rindeküla naist lahkumast",
-      "url": "https://www.err.ee/1610217964/err-ukrainas-kassid-ja-kits-lenotska-hoiavad-rindekula-naist-lahkumast",
-      "original_url": "https://www.err.ee/1610217964/err-ukrainas-kassid-ja-kits-lenotska-hoiavad-rindekula-naist-lahkumast",
-      "source": "err-uudised",
-      "published_at": "2026-12-07T19:23:00Z",
-      "date_basis": "published",
-      "excerpt": "Ukraina siseneb järjekordsesse sõjatalve. Kummalisel kombel on mõnikord rindeäärsetes külades kütte ja elektriga olukord parem kui Kiievis ja teistes suurlinnades. Paljud Harkivi oblasti külad asuvad rindejoone lähedal.",
-      "category": "estonia",
-      "language": "et"
-    },
-    {
       "id": "10c76555487d061a4a7a7b5e",
       "title": "Знает ли Кремль страну, которой правит? Кто сейчас в «партии войны»?",
       "url": "https://novayagazeta.eu/articles/2026/12/07/znaet-li-kreml-stranu-kotoroi-pravit-kto-seichas-v-partii-voiny",
@@ -4070,6 +4058,18 @@
       "language": "en"
     },
     {
+      "id": "1ebd7c1a5dfdad3b85f7986c",
+      "title": "NATO pisendas Kushneri algatatud Ukrainat puudutavate kõneluste tähtsust",
+      "url": "https://www.err.ee/1610219839/nato-pisendas-kushneri-algatatud-ukrainat-puudutavate-koneluste-tahtsust",
+      "original_url": "https://www.err.ee/1610219839/nato-pisendas-kushneri-algatatud-ukrainat-puudutavate-koneluste-tahtsust",
+      "source": "err-uudised",
+      "published_at": "2026-12-09T15:18:00Z",
+      "date_basis": "published",
+      "excerpt": "Ametnike sõnul ei too USA eriesindaja Jared Kushneri välja pakutud NATO kõnelused Ukraina julgeolekugarantiide üle tõenäoliselt läbimurret, sest Venemaa keeldub täiemahulise sõja lõpetamiseks läbirääkimisi pidamast, vahendas Politico.",
+      "category": "estonia",
+      "language": "et"
+    },
+    {
       "id": "1ecc03f73a77af579f1ed1da",
       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
@@ -4515,13 +4515,13 @@
     },
     {
       "id": "21a9f4acd866f95f38da50cd",
-      "title": "Burnham and Badenoch clash over BBC funding plan at PMQs – UK politics live",
+      "title": "PM says he wants ‘affordable’ licence fee as Badenoch accuses him of planning ‘BBC poll tax’ – UK politics live",
       "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
       "original_url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
       "source": "guardian-world",
       "published_at": "2026-12-09T14:31:46Z",
       "date_basis": "published",
-      "excerpt": "PM says plans for funding of public broadcaster will be announced next week as leader of opposition accuses him of seeking ‘a BBC poll tax’ At his press conference, Nigel Farage also announced what he described as 10 “golden rules” that Reform UK candidates would have to endorse. They are all about enforcing a hard…",
+      "excerpt": "Andy Burnham says plans for funding of public broadcaster will be announced next week At his press conference, Nigel Farage also announced what he described as 10 “golden rules” that Reform UK candidates would have to endorse. They are all about enforcing a hard Brexit (going beyond the hard Brexit negotiated by Boris…",
       "category": "world",
       "language": "en"
     },
@@ -5042,18 +5042,6 @@
       "language": "ru"
     },
     {
-      "id": "25fa155731892ce77ca003c6",
-      "title": "Marlyne Barrett, Chicago Med actor, dies at 48",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/06/marlyne-barrett-chicago-med-actor-dies-aged-48",
-      "original_url": "https://www.theguardian.com/tv-and-radio/2026/dec/06/marlyne-barrett-chicago-med-actor-dies-aged-48",
-      "source": "guardian-world",
-      "published_at": "2026-12-06T07:28:54Z",
-      "date_basis": "published",
-      "excerpt": "Barrett announced in 2022 she had been diagnosed with uterine and ovarian cancer and later went into remission after treatment Chicago Med actress Marlyne Barrett, who appeared in almost 200 episodes of the long-running medical drama, has died aged 48. NBC, Universal Television and Wolf Entertainment confirmed her…",
-      "category": "world",
-      "language": "en"
-    },
-    {
       "id": "262b979efda1301505700664",
       "title": "Eisenkot announces new government in Israel",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
@@ -5083,7 +5071,7 @@
       "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
       "original_url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
       "source": "guardian-world",
-      "published_at": "2026-12-09T14:50:53Z",
+      "published_at": "2026-12-09T15:05:18Z",
       "date_basis": "published",
       "excerpt": "Chancellor says there is ‘no evidence’ that CDU members supported Ulrich Siegmund in vote that will see far-right party lead Saxony-Anhalt We are just getting a line that Ukraine and US negotiating teams will hold talks on ending the war later today, which will also include Europeans. Kyiv’s ‌top negotiator Kyrylo…",
       "category": "world",
@@ -5232,18 +5220,6 @@
       "excerpt": "Ajal, mil uudiste esikülgedel on jätkuvalt pildid purustatud Ukraina linnadest, on stuudio Täna noored arhitektid Tallinna arhitektuuribiennaali (TAB) raames tõstnud taas fookusesse Nõukogude pommirünnakust jäänud tühimiku Tallinna vanalinnas, sõnas Margit Mutso kultuurikommentaaris.",
       "category": "estonia",
       "language": "et"
-    },
-    {
-      "id": "27f3687c5c82a9b8b8187c39",
-      "title": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
-      "original_url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
-      "source": "al-jazeera",
-      "published_at": "2026-12-06T15:39:18Z",
-      "date_basis": "published",
-      "excerpt": "Ukrainian President Volodymyr Zelenskyy attended Ukraine’s Army Day parade in Kyiv.",
-      "category": "world",
-      "language": "en"
     },
     {
       "id": "2811f75cbdc897b0b312ba09",
@@ -10070,18 +10046,6 @@
       "language": "en"
     },
     {
-      "id": "4a177ecc2af1db50d86a0c9d",
-      "title": "Raja: kipume unustama aasta lõpuga ära aasta alguse võistlused",
-      "url": "https://sport.err.ee/1610217973/raja-kipume-unustama-aasta-lopuga-ara-aasta-alguse-voistlused",
-      "original_url": "https://sport.err.ee/1610217973/raja-kipume-unustama-aasta-lopuga-ara-aasta-alguse-voistlused",
-      "source": "err-uudised",
-      "published_at": "2026-12-07T18:57:00Z",
-      "date_basis": "published",
-      "excerpt": "Esmaspäevast algas 2026. aasta spordiaasta tähtede rahvahääletus. Eesti Olümpiakomitee sportlaskomisjoni esimees Allar Raja ja esindajate kogu liige Harri Lill rääkisid \"Ringvaates\" kandidaatidest ning Raja sõnul kiputakse hääletamisel ära unustama aasta alguses toimunud võistlusi.",
-      "category": "estonia",
-      "language": "et"
-    },
-    {
       "id": "4a2806d8a267c329256232c5",
       "title": "Here's what you can do when your Fitbit won't sync",
       "url": "https://www.engadget.com/2335587/what-do-fitbit-wont-sync/",
@@ -11498,6 +11462,18 @@
       "language": "en"
     },
     {
+      "id": "5570c2350cf56dcbd28ebeb4",
+      "title": "Mullu Austraalia lahtised võitnud Keys jääb 2027. aasta turniirilt eemale",
+      "url": "https://sport.err.ee/1610219800/mullu-austraalia-lahtised-voitnud-keys-jaab-2027-aasta-turniirilt-eemale",
+      "original_url": "https://sport.err.ee/1610219800/mullu-austraalia-lahtised-voitnud-keys-jaab-2027-aasta-turniirilt-eemale",
+      "source": "err-uudised",
+      "published_at": "2026-12-09T15:15:00Z",
+      "date_basis": "published",
+      "excerpt": "Eelmisel aastal Austraalias oma esimese suure slämmi tiitli võitnud USA tennisist Madison Keys (WTA 19.) jääb 2027. aasta turniirilt eemale.",
+      "category": "estonia",
+      "language": "et"
+    },
+    {
       "id": "558af880c1fcce60ab68de23",
       "title": "How to get better answers from Perplexity",
       "url": "https://www.engadget.com/2331643/how-get-better-answers-perplexity/",
@@ -11580,18 +11556,6 @@
       "excerpt": "Один из самых крупных и редких алмазов «Звезда Ботсваны», весом 1098 карат, будет разделен на несколько ограненных драгоценных камней. Бриллианты, как планируется, будут выставлены на продажу, сообщил аукционный дом Christie's.",
       "category": "russia-ukraine",
       "language": "ru"
-    },
-    {
-      "id": "56099f3b65c42b09d696b083",
-      "title": "Deposit Guarantee Fund puts Megabank loan portfolio up for sale",
-      "url": "https://www.ukrinform.net/rubric-economy/4192253-deposit-guarantee-fund-puts-megabank-loan-portfolio-up-for-sale.html",
-      "original_url": "https://www.ukrinform.net/rubric-economy/4192253-deposit-guarantee-fund-puts-megabank-loan-portfolio-up-for-sale.html",
-      "source": "ukrinform",
-      "published_at": "2026-12-06T12:00:00Z",
-      "date_basis": "published",
-      "excerpt": "Assets of JSC Megabank, which is being liquidated by the Deposit Guarantee Fund of Ukraine (DGF), have been put up for auction on the Prozorro.Sale platform, with bidding scheduled for December 22, 2026.",
-      "category": "russia-ukraine",
-      "language": "en"
     },
     {
       "id": "5631d327ff815d8d25006c22",
@@ -13211,6 +13175,18 @@
       "date_basis": "published",
       "excerpt": "Michael Saylor's firm also repurchased $293 million of its STRC preferred stock, as rival Bitcoin treasury firms take a more defensive stance.",
       "category": "technology",
+      "language": "en"
+    },
+    {
+      "id": "61d8ccbaaf9b9475833164b3",
+      "title": "Dani Alves’s rape conviction reversal confirmed by Spanish Supreme Court",
+      "url": "https://www.aljazeera.com/sports/2026/12/9/dani-alvess-rape-conviction-reversal-confirmed-by-spanish-supreme-court?traffic_source=rss",
+      "original_url": "https://www.aljazeera.com/sports/2026/12/9/dani-alvess-rape-conviction-reversal-confirmed-by-spanish-supreme-court?traffic_source=rss",
+      "source": "al-jazeera",
+      "published_at": "2026-12-09T15:08:01Z",
+      "date_basis": "published",
+      "excerpt": "Spain's top court reversed the decision on the basis of 'sufficient evidence to convict' the Brazilian footballer.",
+      "category": "world",
       "language": "en"
     },
     {
@@ -26006,18 +25982,6 @@
       "language": "en"
     },
     {
-      "id": "b8d0b28de84625fe3ad52677",
-      "title": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
-      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
-      "original_url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
-      "source": "al-jazeera",
-      "published_at": "2026-12-06T15:49:09Z",
-      "date_basis": "published",
-      "excerpt": "Iranian Foreign Minister Abbas Araghchi tells Al Jazeera the region cannot continue in a state of neither war nor peace.",
-      "category": "world",
-      "language": "en"
-    },
-    {
       "id": "b8d3b51a153ae052c7f98a1a",
       "title": "Медведев заявил, что за 2026 год контракт подписали 392 тыс. человек",
       "url": "https://istories.media/news/2026/12/08/medvedev-zayavil-chto-za-2026-god-kontrakt-podpisali-392-tis-chelovek/",
@@ -27026,6 +26990,18 @@
       "language": "et"
     },
     {
+      "id": "bff4b904c460efc24c6f6922",
+      "title": "Massive fire torches 21 warehouses in Indonesia",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/massive-fire-torches-21-warehouses-in-indonesia?traffic_source=rss",
+      "original_url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/massive-fire-torches-21-warehouses-in-indonesia?traffic_source=rss",
+      "source": "al-jazeera",
+      "published_at": "2026-12-09T15:05:15Z",
+      "date_basis": "published",
+      "excerpt": "Indonesian firefighters deployed a robot to battle a massive blaze as warehouse walls threatened to collapse.",
+      "category": "world",
+      "language": "en"
+    },
+    {
       "id": "c008ab9c460aa7139a281dad",
       "title": "NYT sues SpaceX over copyright infringement",
       "url": "https://www.engadget.com/2339649/nyt-sues-spacex-over-copyright-infringement/",
@@ -27491,6 +27467,18 @@
       "date_basis": "published",
       "excerpt": "",
       "category": "technology",
+      "language": "en"
+    },
+    {
+      "id": "c372a6ed03a21c8bcb277f4a",
+      "title": "Russian strikes cause major power supply problems, over 1,300 homes without heating in Kyiv – Zelensky",
+      "url": "https://www.ukrinform.net/rubric-society/4193455-russian-strikes-cause-major-power-supply-problems-over-1300-homes-without-heating-in-kyiv-zelensky.html",
+      "original_url": "https://www.ukrinform.net/rubric-society/4193455-russian-strikes-cause-major-power-supply-problems-over-1300-homes-without-heating-in-kyiv-zelensky.html",
+      "source": "ukrinform",
+      "published_at": "2026-12-09T15:20:00Z",
+      "date_basis": "published",
+      "excerpt": "Ukrainian President Volodymyr Zelensky has said that more than 1,300 residential buildings in Kyiv were without heating as of this morning. The power supply situation also remains difficult in Zaporizhzhia and the Chernihiv, Dnipropetrovsk and Kharkiv regions.",
+      "category": "russia-ukraine",
       "language": "en"
     },
     {
@@ -32023,7 +32011,7 @@
       "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
       "original_url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
       "source": "guardian-world",
-      "published_at": "2026-12-09T14:55:54Z",
+      "published_at": "2026-12-09T15:10:28Z",
       "date_basis": "published",
       "excerpt": "President posts on Truth Social complaining current rates are too high amid reports his aide has written to Fed officials urging a cut Trump aide ‘emailed Fed officials urging them to cut interest rates’ Sign up to the Breaking News US email At 10am ET we’ll bring you the latest from the supreme court, when oral…",
       "category": "world",
@@ -33323,6 +33311,18 @@
       "date_basis": "published",
       "excerpt": "Foreign Minister Andrii Sybiha called it a milestone toward OECD membership.",
       "category": "russia-ukraine",
+      "language": "en"
+    },
+    {
+      "id": "eb7bcc3091afac52d27a0bbb",
+      "title": "California city official accused of taking drug and sex bribes in lawsuit over cannabis competition",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/suit-bribes-adelanto-california-cannabis-business",
+      "original_url": "https://www.theguardian.com/us-news/2026/dec/09/suit-bribes-adelanto-california-cannabis-business",
+      "source": "guardian-world",
+      "published_at": "2026-12-09T15:00:42Z",
+      "date_basis": "published",
+      "excerpt": "Cannabis company claimed David Separzadeh bribed Adelanto city manager Jessie Flores and called him his ‘puppet’ A southern California city manager was bribed with cash and illegal narcotics, plied with prostitutes, and then blackmailed by a cannabis business owner seeking to eliminate his competition, a recent…",
+      "category": "world",
       "language": "en"
     },
     {
