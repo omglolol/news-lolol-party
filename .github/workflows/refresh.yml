@@ -2,7 +2,8 @@ name: Refresh news and deploy
 
 on:
   schedule:
-    - cron: '17 */4 * * *'
+    # More opportunities to recover when GitHub delays or drops a schedule event.
+    - cron: '23 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -19,6 +20,10 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 8
+    outputs:
+      artifact_name: ${{ steps.publication.outputs.artifact_name }}
+      edition_sha256: ${{ steps.publication.outputs.edition_sha256 }}
+      source_commit: ${{ steps.publication.outputs.source_commit }}
     permissions:
       contents: write
       pages: read
@@ -31,6 +36,10 @@ jobs:
           python-version: '3.13'
           cache: pip
       - run: python -m pip install -r requirements.txt
+      - name: Test refresh and publication recovery
+        run: |
+          python -m unittest discover -s tests -p 'test_*.py'
+          node --test tests/*.test.cjs
       - name: Collect public RSS feeds
         run: python scripts/aggregate.py collect
       - name: Generate the static website
@@ -52,16 +61,24 @@ jobs:
             done
             exit 1
           fi
+      - name: Identify this publication
+        id: publication
+        run: |
+          echo "artifact_name=github-pages-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" >> "$GITHUB_OUTPUT"
+          echo "edition_sha256=$(sha256sum site/data/news.json | cut -d ' ' -f 1)" >> "$GITHUB_OUTPUT"
+          echo "source_commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
+          name: ${{ steps.publication.outputs.artifact_name }}
           path: site
           retention-days: 1
   deploy:
     needs: build
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     permissions:
+      contents: read
       pages: write
       id-token: write
     environment:
@@ -71,3 +88,13 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ needs.build.outputs.artifact_name }}
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ needs.build.outputs.source_commit }}
+          persist-credentials: false
+      - name: Verify the exact edition on the custom domain
+        env:
+          EXPECTED_SHA256: ${{ needs.build.outputs.edition_sha256 }}
+        run: python3 scripts/verify_live.py --expected-sha256 "$EXPECTED_SHA256"

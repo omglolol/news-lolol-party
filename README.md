@@ -4,11 +4,36 @@ A small, public, text-only RSS reader for World, Estonia, AI & Technology, Russi
 
 ## Hosting
 
-GitHub Actions collects feeds and publishes the static `site/` directory to GitHub Pages. Refreshes run every four hours, at minute 17 in UTC, with a manual **Run workflow** trigger. Scheduled GitHub jobs can be delayed; the displayed update time reports the actual last successful collection.
+GitHub Actions collects feeds and publishes the static `site/` directory to GitHub Pages. Refreshes are scheduled **hourly at minute 23 UTC**, with a manual **Run workflow** trigger. This provides more recovery opportunities when GitHub delays or drops scheduled events. It is a best-effort schedule, not an hourly delivery guarantee; the displayed update time reports the actual last successful collection.
 
-An open reader checks for a newer published edition every five minutes while visible and when returning to the tab. Filters, search, and the number of loaded stories are preserved. Article times are the publishers' original dates, which can be earlier than the edition's last refresh. A temporary network error keeps the currently loaded edition available.
+An open reader checks for a newer published edition every five minutes while visible and when returning to or focusing the tab, including page restoration. Requests time out after 15 seconds, including response-body loading, so a stalled connection cannot permanently block subsequent checks. Filters, search, and the number of loaded stories are preserved. Article times are the publishers' original dates, which can be earlier than the edition's last refresh. A temporary network error keeps the currently loaded edition available.
 
 Each run starts from the current `main` branch. Saving refreshed data retries a failed GitHub push up to three times, with 5- and 10-second pauses. If all attempts fail, deployment stops and the last published edition stays available.
+
+Each build attempt has a distinct Pages artifact name, passed to the deploy job through build outputs. Retrying just deployment uses that build's name; rerunning the whole workflow creates a new name. After Pages reports success, the workflow checks the custom domain against the built edition's SHA-256 digest and checks that the edition is recent and nonempty. This check retries briefly for CDN propagation; failure makes the workflow fail rather than reporting an unverified publication as successful.
+
+### Refresh diagnosis and recovery
+
+On 9 December 2026 the workflow was active and its latest collection and deployment both passed, but scheduled runs since the previous repair had gaps of roughly 8–18 hours. The public edition at 01:52 UTC was still served more than 13 hours later. The observed failure was missing/late schedule starts, not a stopped collector or a broken RSS parser. The earlier manual refresh on 3 December restored one edition without changing this dependency. GitHub does not expose a per-event explanation for the missing starts; a particular platform incident is not a proven cause. [GitHub documents that scheduled events may be delayed or dropped](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule).
+
+The hourly schedule mitigates this gap but still depends on GitHub's scheduler. The reader warns when its edition is more than four hours old, without claiming a refresh is currently running. If repeated long gaps continue, use an independently scheduled dispatcher with explicitly configured credentials/ownership; none is silently provisioned by this repair.
+
+For an overdue edition:
+
+1. Compare the public `data/news.json` `updated_at` and the page's Updated time with the latest Actions run. Inspect both **build** and **deploy**, not only the data commit.
+2. Verify that **Refresh news and deploy** is active, then choose **Run workflow** on `main` to start a fresh run. Prefer this over rerunning a historical workflow whose artifact naming predates the repair.
+3. Wait for collection, publication and **Verify the exact edition on the custom domain** to pass. Reload the reader and confirm newer stories and the disappearance of its stale-edition notice.
+4. If collection fails, inspect source status without erasing cached reports. If publication fails, the previous public edition remains; inspect the specific failing step before retrying. Do not equate an enabled schedule with proof of future execution.
+
+Local recovery checks (no live feed writes):
+
+```sh
+python -m unittest discover -s tests -p 'test_*.py'
+node --test tests/*.test.cjs
+python scripts/aggregate.py build
+```
+
+The unit checks cover stale/mismatched/empty publication rejection, bounded network retries and browser recovery after a stalled request or response body. Collector source selection, article calculations and filtering are unchanged by this operational repair.
 
 Cloudflare is used only for the `news.lolol.party` DNS record. This project has no Cloudflare Worker, D1, R2, Pages build, billing integration, or connection to theye.news. The existing lolol.party gallery and forum are independent too.
 

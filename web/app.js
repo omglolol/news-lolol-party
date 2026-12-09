@@ -15,16 +15,18 @@ $('search').addEventListener('input',()=>{visible=pageSize;render();});$('source
 async function start(){
   if(loading)return;
   loading=true;
+  const controller=new AbortController();
+  const timeout=setTimeout(()=>controller.abort(),15000);
   try{
-    const response=await fetch('data/news.json',{cache:'no-cache'});
+    const response=await fetch('data/news.json',{cache:'no-cache',signal:controller.signal});
     if(!response.ok)throw new Error('Could not load the latest edition.');
     const next=await response.json();
     const changed=!news||next.updated_at!==news.updated_at;
     news=next;
     $('updated').textContent='Updated '+refreshFormat.format(new Date(news.updated_at))+' · Tallinn';
     const age=(Date.now()-new Date(news.updated_at))/3600000;
-    $('notice').hidden=age<=12;
-    if(age>12)$('notice').textContent='This edition is more than 12 hours old. The last successful collection is still available while the next refresh runs.';
+    $('notice').hidden=age<=4;
+    if(age>4)$('notice').textContent='This edition is more than 4 hours old. Automatic updates are delayed; showing the last successful collection.';
     if(!changed)return;
     populateSources();render();
     const status=element('div');
@@ -39,10 +41,12 @@ async function start(){
     status.append(list);$('source-status').replaceChildren(status);
   }catch(error){
     if(!news)$('updated').textContent='Edition unavailable';
-    $('notice').textContent=news?'Could not check for a newer edition. Your last loaded edition is still available.':error.message+' Please reload in a moment.';
+    $('notice').textContent=news?'Could not check for a newer edition. Your last loaded edition is still available.':(error.name==='AbortError'?'The latest edition request timed out.':error.message)+' Please reload in a moment.';
     $('notice').hidden=false;
-  }finally{loading=false;}
+  }finally{clearTimeout(timeout);loading=false;}
 }
 start();
 setInterval(()=>{if(!document.hidden)start();},5*60*1000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)start();});
+window.addEventListener('pageshow',()=>{if(!document.hidden)start();});
+window.addEventListener('focus',()=>{if(!document.hidden)start();});
