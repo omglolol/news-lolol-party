@@ -1,5 +1,5 @@
 {
-  "last_successful_refresh": "2027-01-01T20:00:26Z",
+  "last_successful_refresh": "2027-01-02T01:16:31Z",
   "articles": [
     {
       "id": "00135a5bef0aaff1e2b711a1",
@@ -698,15 +698,15 @@
       "language": "en"
     },
     {
-      "id": "05c38764039f131a84b395a1",
-      "title": "5 of the most valuable vintage gadgets ever sold",
-      "url": "https://www.engadget.com/2354316/most-valuable-vintage-gadgets/",
-      "original_url": "https://www.engadget.com/2354316/most-valuable-vintage-gadgets/",
-      "source": "engadget",
-      "published_at": "2026-12-26T21:15:00Z",
+      "id": "05db92ee3dbbe3dc2925833d",
+      "title": "Where things stand as U.S.-Iran tensions rise again",
+      "url": "https://www.pbs.org/newshour/world/where-things-stand-as-u-s-iran-tensions-rise-again",
+      "original_url": "https://www.pbs.org/newshour/world/where-things-stand-as-u-s-iran-tensions-rise-again",
+      "source": "pbs-world",
+      "published_at": "2027-01-01T20:15:39Z",
       "date_basis": "published",
-      "excerpt": "Some vintage tech is destined to be forgotten, but standout items can fetch many thousands of dollars from enthusiasts and collectors.",
-      "category": "technology",
+      "excerpt": "The new, Democrat-controlled U.S. Congress takes office on Sunday. The Israeli leader who pressed Trump into launching the war is out of office. And Iran's neighbors are more outspoken about regional security, with several foreign ministers invited to meet on Sunday in Tehran.",
+      "category": "world",
       "language": "en"
     },
     {
@@ -1250,6 +1250,18 @@
       "language": "en"
     },
     {
+      "id": "0a8ba8003b4878714342fb68",
+      "title": "Разведка США: Россия, вероятно, помогала Кубе в разработке дронов",
+      "url": "https://www.dw.com/ru/разведка-сша-россия-вероятно-помогала-кубе-в-разработке-дронов/a-80333108?maca=rus-rss-ru-all-1126-rdf",
+      "original_url": "https://www.dw.com/ru/разведка-сша-россия-вероятно-помогала-кубе-в-разработке-дронов/a-80333108?maca=rus-rss-ru-all-1126-rdf",
+      "source": "dw-ru",
+      "published_at": "2027-01-01T20:15:00Z",
+      "date_basis": "updated",
+      "excerpt": "Документ с данными разведки США о программе Кубы по разработке беспилотников был передан в Конгресс. Из него следует, что Китай и, вероятно, Россия помогали Гаване в этой области.",
+      "category": "russia-ukraine",
+      "language": "ru"
+    },
+    {
       "id": "0a92de2886b2eb798bb17d46",
       "title": "Former Russian deputy defense minister's sentence increased to 13.5 years after new bribery conviction",
       "url": "https://kyivindependent.com/former-russian-deputy-defense-ministers-sentence-increased-to-13-5-years-after-new-bribery-conviction/",
@@ -1320,18 +1332,6 @@
       "excerpt": "Korvpalli Euroliigas alistas Fenerbahce kodupubliku ees 76:72 Panathinaikosi ja jätkab kodusaalis kaotuseta.",
       "category": "estonia",
       "language": "et"
-    },
-    {
-      "id": "0b0a098655cdcc6f528e381f",
-      "title": "These older iPad models are less likely to update in 2027",
-      "url": "https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027/",
-      "original_url": "https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027/",
-      "source": "engadget",
-      "published_at": "2026-12-26T20:15:00Z",
-      "date_basis": "published",
-      "excerpt": "Some older iPads may be on the chopping block this fall. Find out whether yours made the at-risk list and what to do if Apple cuts it loose.",
-      "category": "technology",
-      "language": "en"
     },
     {
       "id": "0b1c12d3042234fae48aa2b9",
@@ -2138,6 +2138,18 @@
       "language": "et"
     },
     {
+      "id": "0ffe3d572aa643315f44eb36",
+      "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+      "original_url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+      "source": "al-jazeera",
+      "published_at": "2027-01-02T00:00:00Z",
+      "date_basis": "published",
+      "excerpt": "The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.",
+      "category": "world",
+      "language": "en"
+    },
+    {
       "id": "0fffc4b05f72d13c50ec4814",
       "title": "What we know about the U.S. military strike on Cuba",
       "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba",
@@ -2438,18 +2450,6 @@
       "language": "en"
     },
     {
-      "id": "119fa072d77cc6298aadabc4",
-      "title": "Some of our favorite gadgets serve an extra purpose in winter",
-      "url": "https://www.engadget.com/2352639/favorite-gadgets-serve-extra-winter-purpose/",
-      "original_url": "https://www.engadget.com/2352639/favorite-gadgets-serve-extra-winter-purpose/",
-      "source": "engadget",
-      "published_at": "2026-12-26T18:00:00Z",
-      "date_basis": "published",
-      "excerpt": "Wear over-ear headphones and break out your styluses this holiday season.",
-      "category": "technology",
-      "language": "en"
-    },
-    {
       "id": "11a5096aa3909d15ae779488",
       "title": "В России вступил в силу запрет на рекламу в Telegram и YouTube",
       "url": "https://www.dw.com/ru/в-россии-вступил-в-силу-запрет-на-рекламу-в-telegram-и-youtube/a-80330467?maca=rus-rss-ru-all-1126-rdf",
@@ -2618,18 +2618,6 @@
       "language": "en"
     },
     {
-      "id": "1322fb34d8c4a9d17afc022a",
-      "title": "New Ukraine peace talks possible in January, Kremlin says",
-      "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
-      "original_url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
-      "source": "al-jazeera",
-      "published_at": "2026-12-30T20:26:15Z",
-      "date_basis": "published",
-      "excerpt": "President Vladimir Putin called President Trump to tell him he wants a 'comprehensive' settlement, not just a pause.",
-      "category": "world",
-      "language": "en"
-    },
-    {
       "id": "132ba7a3f1aa2d0ad6577a2f",
       "title": "Man arrested for stealing 61 railway fasteners to buy meth",
       "url": "https://www.khaosodenglish.com/news/2026/12/30/man-arrested-for-stealing-61-railway-fasteners-to-buy-meth/",
@@ -2746,6 +2734,18 @@
       "published_at": "2026-12-31T05:45:53Z",
       "date_basis": "published",
       "excerpt": "From Istanbul to Santiago, Palestine is uniting football’s fiercest rivals.",
+      "category": "world",
+      "language": "en"
+    },
+    {
+      "id": "13da7c184011343899443517",
+      "title": "Severe storm washes out New Year celebrations across California",
+      "url": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-rdf",
+      "original_url": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-rdf",
+      "source": "dw-en",
+      "published_at": "2027-01-01T22:38:00Z",
+      "date_basis": "updated",
+      "excerpt": "A powerful storm battered California, triggering flash floods, mudslides, power outages and heavy snowfall. The extreme weather has also forced the unprecedented postponement of the Rose Bowl Game and its annual parade.",
       "category": "world",
       "language": "en"
     },
@@ -3047,18 +3047,6 @@
       "date_basis": "published",
       "excerpt": "Be wary when someone asks you to download an update over Telegram",
       "category": "technology",
-      "language": "en"
-    },
-    {
-      "id": "1590be1288fc6766d90023db",
-      "title": "Intercepted intelligence message points to heavy Russian army losses in Donetsk region",
-      "url": "https://www.ukrinform.net/rubric-ato/4200114-intercepted-intelligence-message-points-to-heavy-russian-army-losses-in-donetsk-region.html",
-      "original_url": "https://www.ukrinform.net/rubric-ato/4200114-intercepted-intelligence-message-points-to-heavy-russian-army-losses-in-donetsk-region.html",
-      "source": "ukrinform",
-      "published_at": "2026-12-29T20:57:00Z",
-      "date_basis": "published",
-      "excerpt": "Intelligence officers have intercepted a conversation indicating that Russian forces have suffered heavy losses in the Donetsk region.",
-      "category": "russia-ukraine",
       "language": "en"
     },
     {
@@ -4034,6 +4022,18 @@
       "language": "en"
     },
     {
+      "id": "1c2954998c67b6e1a3181b10",
+      "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
+      "original_url": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
+      "source": "guardian-world",
+      "published_at": "2027-01-01T21:54:17Z",
+      "date_basis": "published",
+      "excerpt": "Dassey, 37, who was featured in Netflix true crime series, will now leave prison in 2036 Governor Tony Evers of Wisconsin on Friday commuted the life sentence of a man who was convicted of rape and murder as a teenager and whose story was documented in the 2015 Netflix series Making a Murderer. Evers’s action means…",
+      "category": "world",
+      "language": "en"
+    },
+    {
       "id": "1c4f6616f4f779cec5d0dcb8",
       "title": "Google cries thief as attacker steals code from two AI models",
       "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
@@ -4043,18 +4043,6 @@
       "date_basis": "published",
       "excerpt": "The FBI is reportedly on the case",
       "category": "technology",
-      "language": "en"
-    },
-    {
-      "id": "1c50157144e673db4fb1e15e",
-      "title": "“Get Lost”: secret network run helps 4,000 Russian soldiers desert war against Ukraine",
-      "url": "https://euromaidanpress.com/2026/12/26/get-lost-underground-network-run-by-russian-dissident-helps-4000-russian-soldiers-desert-now-150-people-per-day-ask-it-for-way-out/",
-      "original_url": "https://euromaidanpress.com/2026/12/26/get-lost-underground-network-run-by-russian-dissident-helps-4000-russian-soldiers-desert-now-150-people-per-day-ask-it-for-way-out/",
-      "source": "euromaidan",
-      "published_at": "2026-12-26T19:51:11Z",
-      "date_basis": "published",
-      "excerpt": "Some of those asking to flee are officers.",
-      "category": "russia-ukraine",
       "language": "en"
     },
     {
@@ -4115,6 +4103,18 @@
       "date_basis": "published",
       "excerpt": "KANCHANABURI — 28 December 2026, a 66-year-old Buddhist monk was killed after being struck by a car while crossing a road on his morning alms round in Tha Muang district. Police at Tha Muang station were notified of the collision on Saeng Chuto Road, on the side heading towards Kanchanaburi town, at 06:16 on Monday.…",
       "category": "southeast-asia",
+      "language": "en"
+    },
+    {
+      "id": "1d3738133e2aac7ec00c8e4f",
+      "title": "Ukraine's Defense Forces neutralize over 560,000 Russian drones in 2026",
+      "url": "https://www.ukrinform.net/rubric-ato/4200847-ukraines-defense-forces-neutralize-over-560000-russian-drones-in-2026.html",
+      "original_url": "https://www.ukrinform.net/rubric-ato/4200847-ukraines-defense-forces-neutralize-over-560000-russian-drones-in-2026.html",
+      "source": "ukrinform",
+      "published_at": "2027-01-01T22:36:00Z",
+      "date_basis": "published",
+      "excerpt": "Ukraine's Defense Forces neutralized 561,116 Russian drones over the course of 2026.",
+      "category": "russia-ukraine",
       "language": "en"
     },
     {
@@ -4211,6 +4211,18 @@
       "date_basis": "published",
       "excerpt": "A community water supply in Chiang Rai has been found to contain arsenic at 25 times the national safety limit, prompting calls to close it off and for further investigation.",
       "category": "southeast-asia",
+      "language": "en"
+    },
+    {
+      "id": "1e1555294580c8d283bbaf8b",
+      "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+      "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+      "original_url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+      "source": "france24",
+      "published_at": "2027-01-01T21:59:01Z",
+      "date_basis": "published",
+      "excerpt": "Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrikes during the 48-hour truce that appeared to have largely held.",
+      "category": "world",
       "language": "en"
     },
     {
@@ -4430,18 +4442,6 @@
       "language": "en"
     },
     {
-      "id": "20246a78615dce9976eb30dd",
-      "title": "Widespread power cuts hit Odesa region during air raid alert as energy workers race to restore supply",
-      "url": "https://www.ukrinform.net/rubric-ato/4200119-widespread-power-cuts-hit-odesa-region-during-air-raid-alert-as-energy-workers-race-to-restore-supply.html",
-      "original_url": "https://www.ukrinform.net/rubric-ato/4200119-widespread-power-cuts-hit-odesa-region-during-air-raid-alert-as-energy-workers-race-to-restore-supply.html",
-      "source": "ukrinform",
-      "published_at": "2026-12-29T21:58:00Z",
-      "date_basis": "published",
-      "excerpt": "During the air raid alert in Odesa and the surrounding region, there were widespread power cuts; power companies are working flat out.",
-      "category": "russia-ukraine",
-      "language": "en"
-    },
-    {
       "id": "2040eae59f30d724cf22261e",
       "title": "Foreign Ministry says Mahan Air licence cancelled over safety defects",
       "url": "https://thethaiger.com/news/phuket/foreign-ministry-mahan-air-licence-safety-defects",
@@ -4488,6 +4488,18 @@
       "excerpt": "Aastalõpu erisaates \"Lühhike öppetus aastast 2026\" jagas kaamera ees oma lugu Annika (nimi muudetud), kes tänaseks ostab kallid teatripileteid juba kolm korda nädalas.",
       "category": "estonia",
       "language": "et"
+    },
+    {
+      "id": "20a57f329a4ef01e565db509",
+      "title": "Trump announces new US strikes on Iran, threatens to destroy energy infrastructure",
+      "url": "https://kyivindependent.com/trump-announces-new-us-strikes-on-iran-threatens-to-destroy-energy-infrastructure/",
+      "original_url": "https://kyivindependent.com/trump-announces-new-us-strikes-on-iran-threatens-to-destroy-energy-infrastructure/",
+      "source": "kyiv-independent",
+      "published_at": "2027-01-01T23:20:00Z",
+      "date_basis": "published",
+      "excerpt": "Iranian state media reported explosions in Tehran and several other cities on Jan. 2 local time.",
+      "category": "russia-ukraine",
+      "language": "en"
     },
     {
       "id": "20bbd566b5bc0d46250963d4",
@@ -4838,18 +4850,6 @@
       "language": "et"
     },
     {
-      "id": "23c25494057ecffdbcb65965",
-      "title": "Human trafficking probe nets 2nd boat",
-      "url": "https://www.bangkokpost.com/thailand/general/3378912/human-trafficking-probe-nets-2nd-boat",
-      "original_url": "https://www.bangkokpost.com/thailand/general/3378912/human-trafficking-probe-nets-2nd-boat",
-      "source": "bangkok-post",
-      "published_at": "2026-12-26T21:54:00Z",
-      "date_basis": "published",
-      "excerpt": "Police have seized a second speedboat and obtained six more arrest warrants in a human trafficking probe involving 250 migrants in Krabi, bringing the total number of warrants to 14.",
-      "category": "southeast-asia",
-      "language": "en"
-    },
-    {
       "id": "2401971cd24e73c70fcfeb34",
       "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
       "url": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
@@ -4859,6 +4859,18 @@
       "date_basis": "published",
       "excerpt": "",
       "category": "technology",
+      "language": "en"
+    },
+    {
+      "id": "2401b80df682ea4c77a69309",
+      "title": "Ukraine cleared nearly 2,500 new models of weapons and military equipment in 2026, more than 91% made at home",
+      "url": "https://euromaidanpress.com/2027/01/01/ukraine-cleared-nearly-2500-new-models-of-weapons-and-military-equipment-in-2026-more-than-91-made-at-home/",
+      "original_url": "https://euromaidanpress.com/2027/01/01/ukraine-cleared-nearly-2500-new-models-of-weapons-and-military-equipment-in-2026-more-than-91-made-at-home/",
+      "source": "euromaidan",
+      "published_at": "2027-01-01T21:00:00Z",
+      "date_basis": "published",
+      "excerpt": "Drones led the count by far from January to August, ahead of ammunition and a long list of other equipment, and the Defense Ministry cleared new models faster than in 2025.",
+      "category": "russia-ukraine",
       "language": "en"
     },
     {
@@ -4883,6 +4895,18 @@
       "date_basis": "published",
       "excerpt": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
       "category": "world",
+      "language": "en"
+    },
+    {
+      "id": "24657ecc5d19de3c1199094d",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "original_url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "verge",
+      "published_at": "2027-01-01T21:08:31Z",
+      "date_basis": "published",
+      "excerpt": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+      "category": "technology",
       "language": "en"
     },
     {
@@ -4944,6 +4968,18 @@
       "excerpt": "Расходы российского бюджета по итогам 2026 года превысили запланированные на 4,5 триллиона рублей, заявил министр финансов Антон Силуанов.",
       "category": "russia-ukraine",
       "language": "ru"
+    },
+    {
+      "id": "24e2ca65366fe64a8ec78cc3",
+      "title": "U.S., Israel launch joint strikes against Iran after months-long lull in conflict",
+      "url": "https://www.cbc.ca/news/world/livestory/us-israel-strikes-iran-conflict-9.7479106?cmp=rss",
+      "original_url": "https://www.cbc.ca/news/world/livestory/us-israel-strikes-iran-conflict-9.7479106?cmp=rss",
+      "source": "cbc-world",
+      "published_at": "2027-01-02T00:25:55Z",
+      "date_basis": "published",
+      "excerpt": "",
+      "category": "world",
+      "language": "en"
     },
     {
       "id": "24eb7d9f3056dc3f4fca8249",
@@ -5195,18 +5231,6 @@
       "date_basis": "published",
       "excerpt": "Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during political crisis, despite opposition from Timor-Leste leaders Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash Revelation of Howard-Costello…",
       "category": "world",
-      "language": "en"
-    },
-    {
-      "id": "276314e58eb2da24b1e5972a",
-      "title": "6 apps we wish we could use with Android Auto",
-      "url": "https://www.engadget.com/2354311/apps-we-want-on-android-auto/",
-      "original_url": "https://www.engadget.com/2354311/apps-we-want-on-android-auto/",
-      "source": "engadget",
-      "published_at": "2026-12-26T18:15:00Z",
-      "date_basis": "published",
-      "excerpt": "Many app categories work on Android Auto, but we'd love to see support for other apps to make their important information easily accessible.",
-      "category": "technology",
       "language": "en"
     },
     {
@@ -5462,6 +5486,18 @@
       "language": "et"
     },
     {
+      "id": "29c2df93b28a35cb34df14c0",
+      "title": "NY drone show sparks political row",
+      "url": "https://www.bangkokpost.com/thailand/politics/3380435/ny-drone-show-sparks-political-row",
+      "original_url": "https://www.bangkokpost.com/thailand/politics/3380435/ny-drone-show-sparks-political-row",
+      "source": "bangkok-post",
+      "published_at": "2027-01-01T22:09:00Z",
+      "date_basis": "published",
+      "excerpt": "A row over allegations that teachers were pressured to attend New Year countdown celebrations in Buri Ram has escalated into a heated exchange between People's Party MP Rukchanok Srinork and political heavyweight Newin Chidchob, who insists that all participants attended voluntarily.",
+      "category": "southeast-asia",
+      "language": "en"
+    },
+    {
       "id": "29efcb6df2e7a0b70ee2ca1a",
       "title": "Собчак, Кличко, дефолт и фашисты. Что еще подвергли цензуре в «Папиных дочках»?",
       "url": "https://novayagazeta.eu/articles/2026/12/28/sobchak-klichko-defolt-i-fashisty-chto-eshche-podvergli-tsenzure-v-papinykh-dochkakh-news",
@@ -5494,6 +5530,18 @@
       "published_at": "2026-12-29T17:14:00Z",
       "date_basis": "updated",
       "excerpt": "Премьер Польши Дональд Туск опроверг слова Владимира Путина о непричастности России к падению дрона у города Хрубешув. Он показал снимки обломков аппарата \"Герань-5К\" и пообещал передать эти доказательства в Кремль.",
+      "category": "russia-ukraine",
+      "language": "ru"
+    },
+    {
+      "id": "2a340781bce8ddfea9f379ff",
+      "title": "США и Израиль наносят удары по городам Ирана",
+      "url": "https://www.bbc.com/russian/articles/cqzeelry8gn6o?at_campaign=rss&at_medium=RSS",
+      "original_url": "https://www.bbc.com/russian/articles/cqzeelry8gn6o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-ru",
+      "published_at": "2027-01-02T00:55:13Z",
+      "date_basis": "published",
+      "excerpt": "США и Израиль заявили о нанесении серии ударов по Ирану. Они обвиняют Тегеран, в частности, в разработке оружия массового поражения. Иранские государственные СМИ сообщают о взрывах в нескольких городах.",
       "category": "russia-ukraine",
       "language": "ru"
     },
@@ -5591,18 +5639,6 @@
       "date_basis": "published",
       "excerpt": "After more than 2,300 applications failed to produce a steady job in two years, a chemical engineer with a Princeton Ph.D. has been hired by a U.S. nonprofit that preserves the dead at ultra-low temperatures.",
       "category": "southeast-asia",
-      "language": "en"
-    },
-    {
-      "id": "2b13f2e3cfa4542daac71faa",
-      "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
-      "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
-      "original_url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
-      "source": "guardian-world",
-      "published_at": "2026-12-29T12:08:45Z",
-      "date_basis": "published",
-      "excerpt": "Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations Vladimir Putin did something on Monday that was incredibly rare. He came about as close as he ever does to saying sorry to a leader of a Nato country. The Russian president picked up the phone to his…",
-      "category": "world",
       "language": "en"
     },
     {
@@ -6063,11 +6099,11 @@
     },
     {
       "id": "2ea61ca141f768af9f599280",
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
       "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_campaign=rss&at_medium=RSS",
       "original_url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
       "source": "bbc-world",
-      "published_at": "2027-01-01T16:22:45Z",
+      "published_at": "2027-01-01T22:20:53Z",
       "date_basis": "published",
       "excerpt": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
       "category": "world",
@@ -6251,18 +6287,6 @@
       "date_basis": "published",
       "excerpt": "Lê Ngọc Hưng, former deputy chairman of the former-Lào Cai-Province People's Committee to 30 months in prison for “abuse of position and power while performing official duties” in a major corruption case involving Viet-Trung Mining and Metallurgy Co., Ltd., Vietnam Steel Corporation and several related organisations.",
       "category": "southeast-asia",
-      "language": "en"
-    },
-    {
-      "id": "2f7a78470976fd066c34957a",
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_campaign=rss&at_medium=RSS",
-      "original_url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "source": "bbc-world",
-      "published_at": "2026-12-26T20:45:16Z",
-      "date_basis": "published",
-      "excerpt": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-      "category": "world",
       "language": "en"
     },
     {
@@ -6530,6 +6554,18 @@
       "language": "en"
     },
     {
+      "id": "31d3cb3fb202809ec6855a0f",
+      "title": "US, Israel launch strikes on Iran, Trump and Israeli military say",
+      "url": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf",
+      "original_url": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf",
+      "source": "dw-en",
+      "published_at": "2027-01-01T22:46:00Z",
+      "date_basis": "updated",
+      "excerpt": "Blasts have been reported in Iran's capital and second-largest city. The explosions come amid rising tensions between the US and Iran.",
+      "category": "world",
+      "language": "en"
+    },
+    {
       "id": "32006e89bcbb23b4d18f8126",
       "title": "Ukraine and Russia hold almost equal numbers of prisoners of war for the first time during the full-scale war, Kyiv says. 700 more Ukrainians come home, only one Azov fighter among them",
       "url": "https://euromaidanpress.com/2026/12/31/ukraine-and-russia-hold-almost-equal-numbers-of-prisoners-of-war-for-the-first-time-during-the-full-scale-war-kyiv-says-700-more-ukrainians-come-home-only-one-azov-fighter-among-them/",
@@ -6612,6 +6648,18 @@
       "excerpt": "Евгения Чибис, супруга арестованного бывшего губернатора Мурманской области Андрея Чибиса, сообщила во «Вконтакте» об отъезде из региона после семи лет проживания там. По ее словам, сейчас настало время, когда нужно поддержать мужа и быть с родителями и детьми. «Хочешь рассмешить Бога — расскажи ему о своих планах.…",
       "category": "russia-ukraine",
       "language": "ru"
+    },
+    {
+      "id": "327f14c7cdd3fdef678c0eb1",
+      "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+      "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+      "original_url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+      "source": "al-jazeera",
+      "published_at": "2027-01-01T20:18:34Z",
+      "date_basis": "published",
+      "excerpt": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
+      "category": "world",
+      "language": "en"
     },
     {
       "id": "32979fb424c25ba43abbe115",
@@ -6959,6 +7007,30 @@
       "date_basis": "published",
       "excerpt": "Continued implementation of Employment Rights Act grants protection to qualifying employees after six months Almost 6 million workers across Great Britain will gain stronger protections against unfair dismissal from Friday. In one of the biggest shake-ups of employment law in a generation, workers will have the right…",
       "category": "world",
+      "language": "en"
+    },
+    {
+      "id": "3545306a5a7ec6449b844217",
+      "title": "Лондон временно отозвал дипломатов из Тегерана из-за \"риска эскалации\"",
+      "url": "https://www.dw.com/ru/лондон-временно-отозвал-дипломатов-из-тегерана-из-за-риска-эскалации/a-80333171?maca=rus-rss-ru-all-1126-rdf",
+      "original_url": "https://www.dw.com/ru/лондон-временно-отозвал-дипломатов-из-тегерана-из-за-риска-эскалации/a-80333171?maca=rus-rss-ru-all-1126-rdf",
+      "source": "dw-ru",
+      "published_at": "2027-01-01T22:35:00Z",
+      "date_basis": "updated",
+      "excerpt": "Власти Великобритании временно отозвали сотрудников посольства в Иране из-за \"риска внезапной эскалации\" и \"новых атак в регионе\". В правительстве отметили, что не смогут оказать гражданам консульскую помощь на месте.",
+      "category": "russia-ukraine",
+      "language": "ru"
+    },
+    {
+      "id": "354c67ca930b17cf8e369214",
+      "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+      "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+      "original_url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+      "source": "engadget",
+      "published_at": "2027-01-01T22:36:00Z",
+      "date_basis": "published",
+      "excerpt": "Anthropic said the data includes chat titles, page addresses and device locations from various Claude apps.",
+      "category": "technology",
       "language": "en"
     },
     {
@@ -7586,15 +7658,15 @@
       "language": "en"
     },
     {
-      "id": "392ce923c269375979f5a6d9",
-      "title": "Apple will let you customize its products — here's how to do it",
-      "url": "https://www.engadget.com/2352898/apple-product-customization-guide/",
-      "original_url": "https://www.engadget.com/2352898/apple-product-customization-guide/",
-      "source": "engadget",
-      "published_at": "2026-12-26T22:00:00Z",
+      "id": "39211ed7d1952a20cb8282a6",
+      "title": "Ukraine, Türkiye, Bulgaria and Romania to discuss Black Sea security on Jan 7",
+      "url": "https://www.ukrinform.net/rubric-polytics/4200845-ukraine-turkiye-bulgaria-and-romania-to-discuss-black-sea-security-on-jan-7.html",
+      "original_url": "https://www.ukrinform.net/rubric-polytics/4200845-ukraine-turkiye-bulgaria-and-romania-to-discuss-black-sea-security-on-jan-7.html",
+      "source": "ukrinform",
+      "published_at": "2027-01-01T21:40:00Z",
       "date_basis": "published",
-      "excerpt": "Which Apple items can you get engraved?",
-      "category": "technology",
+      "excerpt": "A meeting on Black Sea security involving the naval commanders of Ukraine, Türkiye, Bulgaria and Romania will take place in Istanbul on January 7.",
+      "category": "russia-ukraine",
       "language": "en"
     },
     {
@@ -8186,6 +8258,18 @@
       "language": "en"
     },
     {
+      "id": "3d47ad8c81cc837853e03b05",
+      "title": "U.S., Israel launch heavy strikes on Iran as Trump says its Revolutionary Guard is a 'cancer' and 'must be eradicated'",
+      "url": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up",
+      "original_url": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up",
+      "source": "pbs-world",
+      "published_at": "2027-01-01T23:16:01Z",
+      "date_basis": "published",
+      "excerpt": "The strikes mark a return to major operations after a monthslong lull in the 10-month-old conflict.",
+      "category": "world",
+      "language": "en"
+    },
+    {
       "id": "3d61e19e449e53049f4efc31",
       "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
       "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_campaign=rss&at_medium=RSS",
@@ -8268,6 +8352,18 @@
       "excerpt": "Kunstiteadlane ja Allee galerii peakuraator Harry Liivrand rääkis Vikerraadio aastalõpusaates \"Lõpp hea, kõik hea\", et tehisaru on endale kunstimaastikul oma koha leidnud ja sellesse tuleb suhtuda realistlikult.",
       "category": "estonia",
       "language": "et"
+    },
+    {
+      "id": "3e924b3091701cdc65afc96e",
+      "title": "США и Израиль нанесли авиаудары по нескольким городам Ирана. Тот в ответ запустил баллистические ракеты. В Израиле закрыто воздушное пространство",
+      "url": "https://meduza.io/news/2027/01/02/ssha-i-izrail-nanesli-aviaudary-po-neskolkim-gorodam-irana-v-otvet-iran-nachal-svoyu-operatsiyu-vozdushnoe-prostranstvo-izraila-zakryto-dlya-grazhdanskoy-aviatsii",
+      "original_url": "https://meduza.io/news/2027/01/02/ssha-i-izrail-nanesli-aviaudary-po-neskolkim-gorodam-irana-v-otvet-iran-nachal-svoyu-operatsiyu-vozdushnoe-prostranstvo-izraila-zakryto-dlya-grazhdanskoy-aviatsii",
+      "source": "meduza",
+      "published_at": "2027-01-01T23:27:12Z",
+      "date_basis": "published",
+      "excerpt": "Вооруженные силы США и Израиля нанесли удары по Ирану. Взрывы были слышны как минимум в Тегеране и втором по величине городе в стране, Мешхеде. Как уточняет Axios, операция «Истинный союз» (Operation True Alliance) началась после месяцев экономического давления и попыток закончить войну дипломатическим способом.",
+      "category": "russia-ukraine",
+      "language": "ru"
     },
     {
       "id": "3e9354af176aa5808b17268e",
@@ -8570,18 +8666,6 @@
       "language": "en"
     },
     {
-      "id": "4032ddb819e4d3071bf8df9d",
-      "title": "US launches long-threatened attack on Cuban military targets",
-      "url": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets",
-      "original_url": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets",
-      "source": "france24",
-      "published_at": "2026-12-28T15:02:35Z",
-      "date_basis": "published",
-      "excerpt": "US warplanes bombed military facilities in Cuba's capital Havana in the early hours of Monday to ​destroy drones and other weapons, President Donald Trump said, after long threatening to bring down the nearby island's communist leadership. We discuss that with France 24 international Affairs editor Jamie Smith-Maillet…",
-      "category": "world",
-      "language": "en"
-    },
-    {
       "id": "4038745a39be2c26eb3828d8",
       "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
       "url": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
@@ -8639,18 +8723,6 @@
       "date_basis": "published",
       "excerpt": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic complained, SpaceX eventually shut down training projects involving hundreds of people.…",
       "category": "technology",
-      "language": "en"
-    },
-    {
-      "id": "407f7e1db220de1b2734a335",
-      "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
-      "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
-      "original_url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
-      "source": "al-jazeera",
-      "published_at": "2026-12-30T19:21:53Z",
-      "date_basis": "published",
-      "excerpt": "Snapchat's parent company agrees to multi-million dollar settlement and introduces new safeguards.",
-      "category": "world",
       "language": "en"
     },
     {
@@ -9158,18 +9230,6 @@
       "language": "en"
     },
     {
-      "id": "43f4b9eadb22fc2d9da0167d",
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "original_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "source": "techcrunch-ai",
-      "published_at": "2026-12-26T21:30:32Z",
-      "date_basis": "published",
-      "excerpt": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "category": "technology",
-      "language": "en"
-    },
-    {
       "id": "4409c89c53826c75d32080b3",
       "title": "What you need to know about selling solar power back to the grid",
       "url": "https://www.engadget.com/2353351/selling-solar-power-back-to-grid-explained/",
@@ -9242,18 +9302,6 @@
       "language": "ru"
     },
     {
-      "id": "44771129f1b5ea8a82f17c1a",
-      "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
-      "original_url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
-      "source": "al-jazeera",
-      "published_at": "2026-12-30T19:32:35Z",
-      "date_basis": "published",
-      "excerpt": "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz",
-      "category": "world",
-      "language": "en"
-    },
-    {
       "id": "44a88d5dd96ec6d99f626034",
       "title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
       "url": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
@@ -9300,18 +9348,6 @@
       "excerpt": "Inglismaa jalgpalli esiliigas pidi Eesti jalgpallikoondislane Rocco Robert Shein oma kodumeeskonna Portsmouthiga tunnistama Millwalli 4:2 paremust.",
       "category": "estonia",
       "language": "et"
-    },
-    {
-      "id": "44de00eab7b148b481b991ab",
-      "title": "In Lebanon’s capital, one crisis bleeds into the next",
-      "url": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
-      "original_url": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
-      "source": "al-jazeera",
-      "published_at": "2026-12-30T19:59:29Z",
-      "date_basis": "published",
-      "excerpt": "Ali Hashem was hoping for a quiet evening. The chaos that unfolded highlighted the country Lebanon has turned into.",
-      "category": "world",
-      "language": "en"
     },
     {
       "id": "44e96d2ff45d3dc3a56b7758",
@@ -9698,6 +9734,18 @@
       "language": "en"
     },
     {
+      "id": "470b45977500116e9420f746",
+      "title": "South leads nation in healthy life expectancy among seniors",
+      "url": "https://www.bangkokpost.com/thailand/general/3380510/south-leads-nation-in-healthy-life-expectancy-among-seniors",
+      "original_url": "https://www.bangkokpost.com/thailand/general/3380510/south-leads-nation-in-healthy-life-expectancy-among-seniors",
+      "source": "bangkok-post",
+      "published_at": "2027-01-01T21:09:00Z",
+      "date_basis": "published",
+      "excerpt": "Southern Thailand has the country's highest proportion of centenarians, with 6,413 residents aged over 100, says a study by the Thai Health Promotion Foundation (ThaiHealth) and Walailak University.",
+      "category": "southeast-asia",
+      "language": "en"
+    },
+    {
       "id": "470c9033eab6977731beb7f3",
       "title": "Russian missile attack on Kyiv injures three people",
       "url": "https://www.ukrinform.net/rubric-ato/4200147-russian-missile-attack-on-kyiv-injures-three-people.html",
@@ -9718,6 +9766,18 @@
       "published_at": "2026-12-28T06:31:56Z",
       "date_basis": "published",
       "excerpt": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
+      "category": "world",
+      "language": "en"
+    },
+    {
+      "id": "473e4f0444ad494bf6b0e878",
+      "title": "Britain enacts groundbreaking law to create a smoke-free generation",
+      "url": "https://www.pbs.org/newshour/world/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation",
+      "original_url": "https://www.pbs.org/newshour/world/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation",
+      "source": "pbs-world",
+      "published_at": "2027-01-01T21:42:50Z",
+      "date_basis": "published",
+      "excerpt": "A landmark law bans the sale of tobacco to anyone born after Dec. 31, 2008. That means that anyone who is under 18 on New Year's Day will face a lifetime ban on buying cigarettes — even after they turn 18.",
       "category": "world",
       "language": "en"
     },
@@ -9756,6 +9816,18 @@
       "excerpt": "Cuba's leader once wished Putin \"success\" in his war.",
       "category": "russia-ukraine",
       "language": "en"
+    },
+    {
+      "id": "479f863cf8fe841ed84f5897",
+      "title": "Куба заявила, что беспилотники на атакованном США объекте имели оборонительное назначение",
+      "url": "https://www.bbc.com/russian/articles/cmlyyq8e18v8o?at_campaign=rss&at_medium=RSS",
+      "original_url": "https://www.bbc.com/russian/articles/cmlyyq8e18v8o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-ru",
+      "published_at": "2027-01-01T21:46:39Z",
+      "date_basis": "published",
+      "excerpt": "Американская разведка утверждает, что Куба в будущем может предпринять действия, которые подвергнут «граждан, интересы и имущество США риску».",
+      "category": "russia-ukraine",
+      "language": "ru"
     },
     {
       "id": "47ec03c219c0b0118d5954b3",
@@ -9998,6 +10070,18 @@
       "language": "ru"
     },
     {
+      "id": "4a136eea617d90fe7ca07f9e",
+      "title": "Storm Eric disrupts New Year travel, cuts power across France",
+      "url": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf",
+      "original_url": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf",
+      "source": "dw-en",
+      "published_at": "2027-01-01T20:04:00Z",
+      "date_basis": "updated",
+      "excerpt": "Forecasters have warned of strong winds, heavy rain and snow in France. Train services ⁠have been severely disrupted, and hundreds of thousands of households were left without electricity.",
+      "category": "world",
+      "language": "en"
+    },
+    {
       "id": "4a2f0873c0e8fcf499b6bffa",
       "title": "Koh Pha Ngan van driver surrenders over alleged assault on Turkish sisters",
       "url": "https://thethaiger.com/news/south/koh-pha-ngan-van-driver-surrenders-turkish-sisters-assault",
@@ -10082,26 +10166,14 @@
       "language": "ru"
     },
     {
-      "id": "4a8a5ec110eadc4ef3ab0fe2",
-      "title": "Birthday run on Christmas Eve: on his 38th, Ukrainian infantry soldier Wolf and comrade Star punch out of 89 days at front through six Russian drone attacks",
-      "url": "https://euromaidanpress.com/2026/12/26/birthday-run-on-christmas-eve-on-his-38th-ukrainian-infantry-soldier-wolf-and-comrade-star-punch-out-of-89-days-at-front-through-six-russian-drone-attacks/",
-      "original_url": "https://euromaidanpress.com/2026/12/26/birthday-run-on-christmas-eve-on-his-38th-ukrainian-infantry-soldier-wolf-and-comrade-star-punch-out-of-89-days-at-front-through-six-russian-drone-attacks/",
-      "source": "euromaidan",
-      "published_at": "2026-12-26T21:08:34Z",
-      "date_basis": "published",
-      "excerpt": "The soldiers, both named Ivan, spent 88 of those days digging in.",
-      "category": "russia-ukraine",
-      "language": "en"
-    },
-    {
       "id": "4abcbe805aeb4a1a57db2eb0",
-      "title": "Israeli strikes in Gaza kill 20, including two children, in grisly start to 2027",
+      "title": "Israeli strikes in Gaza kill at least 18, including two children, in grisly start to 2027",
       "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
       "original_url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
       "source": "france24",
       "published_at": "2027-01-01T13:34:34Z",
       "date_basis": "published",
-      "excerpt": "Health officials in Gaza said Israeli forces killed at least 20 people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the government of Israeli Prime Minister Gadi Eisenkot was sworn in last month.",
+      "excerpt": "Health officials in Gaza said Israeli forces killed at least 18 people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the government of Israeli Prime Minister Gadi Eisenkot was sworn in last month.",
       "category": "world",
       "language": "en"
     },
@@ -10151,6 +10223,18 @@
       "date_basis": "published",
       "excerpt": "Cambodia Investment Review Canadia Group, one of Cambodia’s oldest and largest business groups, kickstarts its 35th year in business, just over a year after the opening of Techo International Airport, its latest major milestone. Founded in 1991 by Cambodian entrepreneur Pung Kheav Se, the Group has grown from a…",
       "category": "southeast-asia",
+      "language": "en"
+    },
+    {
+      "id": "4b7c1fd4f9648c547ee06c89",
+      "title": "French police investigate new year explosion that injured dozens",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+      "original_url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+      "source": "al-jazeera",
+      "published_at": "2027-01-01T21:27:54Z",
+      "date_basis": "published",
+      "excerpt": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
+      "category": "world",
       "language": "en"
     },
     {
@@ -10258,18 +10342,6 @@
       "published_at": "2026-12-28T10:12:20Z",
       "date_basis": "published",
       "excerpt": "TOKYO (AP) — Japan on Monday executed two death row inmates, including a man convicted of killing 19 disabled people in a knife attack at a care home in 2016 in the deadliest mass attack in post-World War II Japan. The executions were carried out as calls grow to abolish capital punishment in Japan or […] The post…",
-      "category": "southeast-asia",
-      "language": "en"
-    },
-    {
-      "id": "4c236f802f3ed5f8faeb4e78",
-      "title": "Despite UNESCO nod, Indonesia’s tempe artisans are struggling to break even",
-      "url": "https://www.channelnewsasia.com/asia/indonesia-tempeh-food-producers-unesco-soybean-prices-6725341",
-      "original_url": "https://www.channelnewsasia.com/asia/indonesia-tempeh-food-producers-unesco-soybean-prices-6725341",
-      "source": "cna-asia",
-      "published_at": "2026-12-26T22:00:00Z",
-      "date_basis": "published",
-      "excerpt": "Indonesia’s producers of tempe – one of the country’s most ubiquitous foods – are struggling to keep afloat amid rising soybean prices, a weakening rupiah and urban development pressures.",
       "category": "southeast-asia",
       "language": "en"
     },
@@ -10407,13 +10479,13 @@
     },
     {
       "id": "4d150109170f4e129107c391",
-      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
       "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_campaign=rss&at_medium=RSS",
       "original_url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
       "source": "bbc-world",
-      "published_at": "2027-01-01T19:10:11Z",
+      "published_at": "2027-01-01T23:42:46Z",
       "date_basis": "published",
-      "excerpt": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+      "excerpt": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
       "category": "world",
       "language": "en"
     },
@@ -10427,18 +10499,6 @@
       "date_basis": "published",
       "excerpt": "The accident happened Monday morning when a truck carrying 112 passengers lost control.",
       "category": "world",
-      "language": "en"
-    },
-    {
-      "id": "4d48c07a9bd495af48ac5df5",
-      "title": "The 5 coolest new iOS 27 features that came out in 2026",
-      "url": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/",
-      "original_url": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/",
-      "source": "engadget",
-      "published_at": "2026-12-26T20:30:00Z",
-      "date_basis": "published",
-      "excerpt": "iOS 27 was a big leap for the OS, with improvements and new features that stretch far beyond the headline-grabbing Siri AI. Here are some of the best.",
-      "category": "technology",
       "language": "en"
     },
     {
@@ -10559,18 +10619,6 @@
       "date_basis": "published",
       "excerpt": "The Balaklava Thermal Power Plant (TPP) in temporarily occupied Sevastopol has reportedly resumed operations on a trial basis after being knocked out by Ukrainian strikes.",
       "category": "russia-ukraine",
-      "language": "en"
-    },
-    {
-      "id": "4e2babc4ec0eaf5b3fd22f23",
-      "title": "Germany deports Syrian mother, child stuck at Munich Airport for weeks",
-      "url": "https://www.dw.com/en/germany-deports-syrian-mother-child-stuck-at-munich-airport-for-weeks/a-80298655?maca=en-rss-en-all-1573-rdf",
-      "original_url": "https://www.dw.com/en/germany-deports-syrian-mother-child-stuck-at-munich-airport-for-weeks/a-80298655?maca=en-rss-en-all-1573-rdf",
-      "source": "dw-en",
-      "published_at": "2026-12-26T20:30:00Z",
-      "date_basis": "updated",
-      "excerpt": "A woman and her four-year-old daughter had been detained at Munich Airport since November. The case has attracted national attention and even an intervention from a UN committee.",
-      "category": "world",
       "language": "en"
     },
     {
@@ -10790,18 +10838,6 @@
       "language": "en"
     },
     {
-      "id": "4f5d25c2ed97c8e42e32a1b5",
-      "title": "You can turn your smartphone into a satellite phone — here's how",
-      "url": "https://www.engadget.com/2352641/how-to-turn-smartphone-into-satellite-phone/",
-      "original_url": "https://www.engadget.com/2352641/how-to-turn-smartphone-into-satellite-phone/",
-      "source": "engadget",
-      "published_at": "2026-12-26T18:15:00Z",
-      "date_basis": "published",
-      "excerpt": "Recent iPhones and some Android devices offer satellite features.",
-      "category": "technology",
-      "language": "en"
-    },
-    {
       "id": "4f7db1877f401cac11be2bc3",
       "title": "Uue muusika reede: Frank Ocean, Adéla, Doja Cat, Emili Rohumaa",
       "url": "https://kultuur.err.ee/1610237698/uue-muusika-reede-frank-ocean-ad-la-doja-cat-emili-rohumaa",
@@ -10994,6 +11030,18 @@
       "language": "en"
     },
     {
+      "id": "507caa886f378175f7b44de0",
+      "title": "News Wrap: Intelligence agencies stop short of calling Cuba threat imminent",
+      "url": "https://www.pbs.org/newshour/show/news-wrap-intelligence-agencies-stop-short-of-calling-cuba-threat-imminent",
+      "original_url": "https://www.pbs.org/newshour/show/news-wrap-intelligence-agencies-stop-short-of-calling-cuba-threat-imminent",
+      "source": "pbs-world",
+      "published_at": "2027-01-01T23:50:08Z",
+      "date_basis": "published",
+      "excerpt": "In our news wrap Friday, U.S. intelligence agencies told Congress that Cuba has been increasing its drone capabilities but stopped short of calling that threat imminent, a new smoking ban went into effect in the U.K. that is meant to prevent future generations from picking up the habit and health officials in Gaza say…",
+      "category": "world",
+      "language": "en"
+    },
+    {
       "id": "50cee9cb1a428360aa9860a2",
       "title": "Активистка Юлия Емельянова вышла на свободу и уехала из Казахстана во Францию",
       "url": "https://novayagazeta.eu/articles/2026/12/31/aktivistka-iuliia-emelianova-vyshla-na-svobodu-i-uekhala-iz-kazakhstana-vo-frantsiiu-news",
@@ -11040,6 +11088,18 @@
       "excerpt": "Владимир Путин подписал закон, который запрещает незаконный майнинг цифровой валюты и незаконную деятельность операторов майнинговой инфраструктуры. В Уголовном кодексе появится новая статья, которая вводит ответственность за майнинг цифровой валюты без включения в соответствующий реестр, если регистрация обязательна.…",
       "category": "russia-ukraine",
       "language": "ru"
+    },
+    {
+      "id": "510357f78ab4c376bd1d4ec2",
+      "title": "Uganda’s Mount Elgon families fight to keep their land",
+      "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+      "original_url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+      "source": "al-jazeera",
+      "published_at": "2027-01-02T00:55:24Z",
+      "date_basis": "published",
+      "excerpt": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
+      "category": "world",
+      "language": "en"
     },
     {
       "id": "5120bc540c248155ccc9132f",
@@ -11150,18 +11210,6 @@
       "language": "ru"
     },
     {
-      "id": "51df684d580311d21f9c5b41",
-      "title": "Govt eyes B4 trillion in tourism revenue by year 2032",
-      "url": "https://www.bangkokpost.com/thailand/general/3378879/govt-eyes-b4-trillion-in-tourism-revenue-by-year-2032",
-      "original_url": "https://www.bangkokpost.com/thailand/general/3378879/govt-eyes-b4-trillion-in-tourism-revenue-by-year-2032",
-      "source": "bangkok-post",
-      "published_at": "2026-12-26T21:30:00Z",
-      "date_basis": "published",
-      "excerpt": "The government is targeting annual tourism revenue of 4 trillion baht by 2032 under a new five-year development plan aimed at strengthening the industry and distributing income more widely.",
-      "category": "southeast-asia",
-      "language": "en"
-    },
-    {
       "id": "521c57ad302e21f9236707f4",
       "title": "Ousted PM Sheikh Hasina fails to cross into Bangladesh",
       "url": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-all-1573-rdf",
@@ -11186,15 +11234,15 @@
       "language": "en"
     },
     {
-      "id": "5222fed426874d046ffe75bc",
-      "title": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months",
-      "url": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months",
-      "original_url": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months",
-      "source": "pbs-world",
-      "published_at": "2026-12-26T21:09:18Z",
+      "id": "522dd0d70db8fc07d66bb82b",
+      "title": "Eighty-five secret Kremlin prisoners identified last year – Bariiev",
+      "url": "https://www.ukrinform.net/rubric-society/4200910-eightyfive-secret-kremlin-prisoners-identified-last-year-bariiev.html",
+      "original_url": "https://www.ukrinform.net/rubric-society/4200910-eightyfive-secret-kremlin-prisoners-identified-last-year-bariiev.html",
+      "source": "ukrinform",
+      "published_at": "2027-01-02T00:25:00Z",
       "date_basis": "published",
-      "excerpt": "The Israeli strike comes during growing domestic unrest in Lebanon, where Hezbollah has been engaged in an escalating power struggle with the government.",
-      "category": "world",
+      "excerpt": "A total of 85 secret Kremlin prisoners held by Russia incommunicado were identified in 2026. Four of them were located by human rights defenders at the Simferopol pretrial detention center shortly before the New Year.",
+      "category": "russia-ukraine",
       "language": "en"
     },
     {
@@ -11230,18 +11278,6 @@
       "published_at": "2026-12-27T09:18:03Z",
       "date_basis": "published",
       "excerpt": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-      "category": "world",
-      "language": "en"
-    },
-    {
-      "id": "527d0292bf374157e61dbf71",
-      "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
-      "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
-      "original_url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
-      "source": "al-jazeera",
-      "published_at": "2026-12-30T20:55:39Z",
-      "date_basis": "published",
-      "excerpt": "Democratic representatives say that Israel must release US citizen detained without charge while visiting family.",
       "category": "world",
       "language": "en"
     },
@@ -11618,18 +11654,6 @@
       "language": "en"
     },
     {
-      "id": "54c774ea112f3a1b368448a7",
-      "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
-      "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
-      "original_url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
-      "source": "guardian-world",
-      "published_at": "2026-12-29T13:00:54Z",
-      "date_basis": "published",
-      "excerpt": "Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the US launched a military strike on Cuba on Monday. Social media users shared AI-generated videos and misattributed footage that included fake…",
-      "category": "world",
-      "language": "en"
-    },
-    {
       "id": "54c84aa75300fef70ef35556",
       "title": "Trump threatens further strikes if Cuba responds to US attacks as Havana asserts 'right to defend itself'",
       "url": "https://kyivindependent.com/trump-says-us-has-attacked-cuba-threatens-further-strikes/",
@@ -11983,7 +12007,7 @@
       "url": "https://www.bbc.com/russian/articles/cwj009qe1e06o?at_campaign=rss&at_medium=RSS",
       "original_url": "https://www.bbc.com/russian/articles/cwj009qe1e06o?at_medium=RSS&at_campaign=rss",
       "source": "bbc-ru",
-      "published_at": "2027-01-01T16:38:15Z",
+      "published_at": "2027-01-01T22:45:14Z",
       "date_basis": "published",
       "excerpt": "Трамп заявил, что не планировал в ближайшее время удары по Ирану, а если бы и планировал, то не сообщил бы об этом журналистам.",
       "category": "russia-ukraine",
@@ -12083,18 +12107,6 @@
       "date_basis": "published",
       "excerpt": "Few politicians have attracted as much public attention in 2026 as People's Party (PP) MP Rukchanok Srinork, better known as Ice. Her year has been defined by high-profile investigations into the use of taxpayers' money, inquiries into government policies, parliamentary confrontations and several legal disputes.",
       "category": "southeast-asia",
-      "language": "en"
-    },
-    {
-      "id": "5793ff207dae485e212f7d08",
-      "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
-      "url": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
-      "original_url": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
-      "source": "guardian-world",
-      "published_at": "2026-12-29T13:00:54Z",
-      "date_basis": "published",
-      "excerpt": "Trump declared US airstrikes on Havana a success but it’s unclear what Washington plans to do and what the goal is Donald Trump has declared the US airstrikes on Cuba a success. But the administration’s comments after the military action have left experts and officials questioning what comes next. Trump said on Monday…",
-      "category": "world",
       "language": "en"
     },
     {
@@ -12338,6 +12350,18 @@
       "language": "en"
     },
     {
+      "id": "59ce46c18c924b5de19275bc",
+      "title": "США и Израиль возобновили удары по Ирану",
+      "url": "https://novayagazeta.eu/articles/2027/01/01/ssha-i-izrail-vozobnovili-udary-po-iranu-news",
+      "original_url": "https://novayagazeta.eu/articles/2027/01/01/ssha-i-izrail-vozobnovili-udary-po-iranu-news",
+      "source": "novaya-europe",
+      "published_at": "2027-01-01T23:28:04Z",
+      "date_basis": "published",
+      "excerpt": "Армии США и Израиля атаковали цели в Иране. Сообщается о взрывах в Тегеране, Карадже, Куме и других городах, данных о последствиях ударов пока нет, сообщает AP. ЦАХАЛ официально объявил о начале операции «Истинный союз». Пресс-служба сообщила, что по всей территории Израиля прозвучали сирены, а на мобильные телефоны…",
+      "category": "russia-ukraine",
+      "language": "ru"
+    },
+    {
       "id": "59f5bac05e212f58b2f1c526",
       "title": "Läti läheb MM-i veerandfinaalis kokku USA-ga",
       "url": "https://sport.err.ee/1610238286/lati-laheb-mm-i-veerandfinaalis-kokku-usa-ga",
@@ -12470,6 +12494,18 @@
       "language": "en"
     },
     {
+      "id": "5af0c1c30fcb203e546956d8",
+      "title": "Cabinet proposes partially reinstating mandatory vehicle inspections for private cars",
+      "url": "https://www.ukrinform.net/rubric-society/4201042-cabinet-proposes-partially-reinstating-mandatory-vehicle-inspections-for-private-cars.html",
+      "original_url": "https://www.ukrinform.net/rubric-society/4201042-cabinet-proposes-partially-reinstating-mandatory-vehicle-inspections-for-private-cars.html",
+      "source": "ukrinform",
+      "published_at": "2027-01-01T19:57:00Z",
+      "date_basis": "published",
+      "excerpt": "The Cabinet of Ministers has registered a bill in the Verkhovna Rada proposing to reintroduce mandatory technical inspections for used cars purchased abroad.",
+      "category": "russia-ukraine",
+      "language": "en"
+    },
+    {
       "id": "5afa083e840da7ad950cfb86",
       "title": "Paramilitary ranger shot dead while on his way to pick up child in Pattani",
       "url": "https://www.khaosodenglish.com/news/2026/12/28/paramilitary-ranger-shot-dead-while-on-his-way-to-pick-up-child-in-pattani/",
@@ -12492,18 +12528,6 @@
       "excerpt": "",
       "category": "russia-ukraine",
       "language": "ru"
-    },
-    {
-      "id": "5b0519b6d7f46c446812a7cf",
-      "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
-      "original_url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
-      "source": "al-jazeera",
-      "published_at": "2026-12-30T21:48:32Z",
-      "date_basis": "published",
-      "excerpt": "Sudan's foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
-      "category": "world",
-      "language": "en"
     },
     {
       "id": "5b26dddf61f230bc19426394",
@@ -12914,6 +12938,18 @@
       "language": "ru"
     },
     {
+      "id": "5eb2b402b45bbcddb3bab130",
+      "title": "New year storm hits California",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+      "original_url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+      "source": "al-jazeera",
+      "published_at": "2027-01-01T21:46:06Z",
+      "date_basis": "published",
+      "excerpt": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days",
+      "category": "world",
+      "language": "en"
+    },
+    {
       "id": "5eb858a19a4784985b42b13d",
       "title": "20,000 5G stations deployed in 2026",
       "url": "https://vietnamnews.vn/society/1807504/20-000-5g-stations-deployed-in-2026.html",
@@ -13175,6 +13211,18 @@
       "date_basis": "published",
       "excerpt": "",
       "category": "technology",
+      "language": "en"
+    },
+    {
+      "id": "60a3911bcfc860dfb067e5e9",
+      "title": "Inside the mind of Saddam Hussein: An FBI interrogator's account",
+      "url": "https://www.pbs.org/newshour/podcasts/compass-points-with-pbs-news/inside-the-mind-of-saddam-hussein-an-fbi-interrogators-account",
+      "original_url": "https://www.pbs.org/newshour/podcasts/compass-points-with-pbs-news/inside-the-mind-of-saddam-hussein-an-fbi-interrogators-account",
+      "source": "pbs-world",
+      "published_at": "2027-01-02T00:30:24Z",
+      "date_basis": "published",
+      "excerpt": "It has been 20 years since Saddam Hussein was brought to justice, and the legal case was largely built by a single FBI investigator. On a special edition of Compass Points, Nick Schifrin gets an intimate look at the motivations, mindset and perceived madness of Saddam Hussein with never-before-heard details from the…",
+      "category": "world",
       "language": "en"
     },
     {
@@ -13502,6 +13550,18 @@
       "language": "en"
     },
     {
+      "id": "62e779560c9d59520029e677",
+      "title": "США и Израиль нанесли удары по Ирану",
+      "url": "https://www.dw.com/ru/сша-и-израиль-нанесли-удары-по-ирану/a-80333205?maca=rus-rss-ru-all-1126-rdf",
+      "original_url": "https://www.dw.com/ru/сша-и-израиль-нанесли-удары-по-ирану/a-80333205?maca=rus-rss-ru-all-1126-rdf",
+      "source": "dw-ru",
+      "published_at": "2027-01-01T23:16:00Z",
+      "date_basis": "updated",
+      "excerpt": "США и Израиль нанесли удары по целям в Иране. Мощные взрывы прогремели в Тегеране, Мешхеде, других городах. С заявлением выступил президент США Дональд Трамп.",
+      "category": "russia-ukraine",
+      "language": "ru"
+    },
+    {
       "id": "62f5ee3e0f871b89b45cdf93",
       "title": "Rain performs at Myanmar New Year celebration despite heavy criticism",
       "url": "https://www.khaosodenglish.com/news/2027/01/01/rain-performs-at-myanmar-new-year-celebration-despite-heavy-criticism/",
@@ -13826,18 +13886,6 @@
       "language": "et"
     },
     {
-      "id": "6536e70f3ebc71f25f31873a",
-      "title": "Удары России по Украине сразу после «рождественского перемирия»: часть Киева без света и воды, в Днепре отключилось электричество",
-      "url": "https://www.bbc.com/russian/articles/cwkgg988p4nzo?at_campaign=rss&at_medium=RSS",
-      "original_url": "https://www.bbc.com/russian/articles/cwkgg988p4nzo?at_medium=RSS&at_campaign=rss",
-      "source": "bbc-ru",
-      "published_at": "2026-12-26T18:33:20Z",
-      "date_basis": "published",
-      "excerpt": "Россия нанесла массированный удар по Украине дронами и ракетами вскоре после завершения рождественского перемирия. В результате ночного обстрела столицы Украины погиб один человек, более десяти получили ранения. В городе возникли серьезные перебои с электроэнергией и подачей воды. Вечером в субботу украинские…",
-      "category": "russia-ukraine",
-      "language": "ru"
-    },
-    {
       "id": "653bd1fa54048c3fe49adafa",
       "title": "Aigro ja Vagul pääsesid Nelja hüppemäe turneel lõppvõistlusele",
       "url": "https://sport.err.ee/1610238061/aigro-ja-vagul-paasesid-nelja-huppemae-turneel-loppvoistlusele",
@@ -13931,6 +13979,18 @@
       "date_basis": "published",
       "excerpt": "It all has to do with the type of scanners being used.",
       "category": "technology",
+      "language": "en"
+    },
+    {
+      "id": "65d9f78cf038b8d8d7f864d1",
+      "title": "Did Iran supply Cuba with drones? What we know about US claims",
+      "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+      "original_url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+      "source": "al-jazeera",
+      "published_at": "2027-01-01T22:32:50Z",
+      "date_basis": "published",
+      "excerpt": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
+      "category": "world",
       "language": "en"
     },
     {
@@ -14330,18 +14390,6 @@
       "language": "en"
     },
     {
-      "id": "69097d2765dd0bf6f3631b03",
-      "title": "More than 18,000 cases of children attacking parents recorded by police in England last year",
-      "url": "https://www.theguardian.com/society/2026/dec/29/child-on-parent-violence-police-figures-england",
-      "original_url": "https://www.theguardian.com/society/2026/dec/29/child-on-parent-violence-police-figures-england",
-      "source": "guardian-world",
-      "published_at": "2026-12-29T16:00:01Z",
-      "date_basis": "published",
-      "excerpt": "Exclusive: Expert says sense of entitlement among young people is adding to surge in violent incidents Police recorded more than 18,000 incidents of children violently attacking their parents last year, it can be revealed, as an expert claimed a sense of “entitlement” among the young was helping to fuel a crisis. The…",
-      "category": "world",
-      "language": "en"
-    },
-    {
       "id": "693c2a564f1fa9e22437cf63",
       "title": "Ukraine brings home another 350 defenders in latest POW exchange",
       "url": "https://www.ukrinform.net/rubric-society/4200630-ukraine-brings-home-another-350-defenders-in-latest-pow-exchange.html",
@@ -14351,18 +14399,6 @@
       "date_basis": "published",
       "excerpt": "Another 350 Ukrainian defenders have been released from Russian captivity in the fourth round of a major prisoner exchange, returning home in time to welcome the New Year 2027.",
       "category": "russia-ukraine",
-      "language": "en"
-    },
-    {
-      "id": "694c933c92d5c0a28b2d1e1b",
-      "title": "Watch: Landslide captured on CCTV in Indonesia",
-      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_campaign=rss&at_medium=RSS",
-      "original_url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
-      "source": "bbc-world",
-      "published_at": "2026-12-26T20:33:37Z",
-      "date_basis": "published",
-      "excerpt": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
-      "category": "world",
       "language": "en"
     },
     {
@@ -14558,18 +14594,6 @@
       "language": "en"
     },
     {
-      "id": "6a7894b0e4725532c8f8c50c",
-      "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
-      "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
-      "original_url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
-      "source": "al-jazeera",
-      "published_at": "2026-12-30T20:40:36Z",
-      "date_basis": "published",
-      "excerpt": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
-      "category": "world",
-      "language": "en"
-    },
-    {
       "id": "6a7c56e707d0cf8de19fc72a",
       "title": "Трамп пообещал «освободить Кубу» и заявил, что Рубио ведет переговоры с властями острова от имени Вашингтона. Власти Кубы это отрицают",
       "url": "https://meduza.io/news/2026/12/30/tramp-poobeschal-osvobodit-kubu-i-zayavil-chto-rubio-vedet-peregovory-s-vlastyami-ostrova-ot-imeni-vashingtona",
@@ -14619,13 +14643,13 @@
     },
     {
       "id": "6aa9dcdb6d697d48bbe1934b",
-      "title": "Powerful storm threatens second tornado near Los Angeles",
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
       "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_campaign=rss&at_medium=RSS",
       "original_url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
       "source": "bbc-world",
-      "published_at": "2027-01-01T16:37:30Z",
+      "published_at": "2027-01-01T21:48:47Z",
       "date_basis": "published",
-      "excerpt": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
+      "excerpt": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
       "category": "world",
       "language": "en"
     },
@@ -14652,6 +14676,18 @@
       "excerpt": "Ukraina relvajõudude peastaabi teatel algas 30. detsembril kell 23.01 Kiievi aja järgi Ukrainas ja Mustal merel uusaastapühade ajaks teine relvarahuperiood, mis pidi kestma 1. jaanuari õhtuni. Aastavahetuse eel teatas peastaap, et relvarahu algusest alates on Ukrainas surma saanud kolm inimest.",
       "category": "estonia",
       "language": "et"
+    },
+    {
+      "id": "6ae416f6e370012cdb071c16",
+      "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "original_url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "source": "guardian-world",
+      "published_at": "2027-01-02T01:08:23Z",
+      "date_basis": "published",
+      "excerpt": "President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat Sign up for the Breaking News US email Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of…",
+      "category": "world",
+      "language": "en"
     },
     {
       "id": "6af4193b14de503c4ed1e888",
@@ -15338,6 +15374,18 @@
       "language": "en"
     },
     {
+      "id": "6f8221dbfbed59c1ce7e782c",
+      "title": "For decades, this sculptor has carved the faces of famous Georgians in huge boulders",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders",
+      "original_url": "https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders",
+      "source": "npr-world",
+      "published_at": "2027-01-01T22:42:49Z",
+      "date_basis": "published",
+      "excerpt": "Near the Republic of Georgia's border with Russia, a sculptor has been spent 40 years carving monumental statues of his eminent countrymen in stone.",
+      "category": "world",
+      "language": "en"
+    },
+    {
       "id": "6f8d81862f9e081a8f0d23bc",
       "title": "Украинская армия начала применять баллистику. Какие цели под угрозой?",
       "url": "https://istories.media/stories/2026/12/30/ukrainskaya-armiya-nachala-primenyat-ballistiku-kakie-tseli-pod-ugrozoi/",
@@ -15348,6 +15396,18 @@
       "excerpt": "Разбираемся с израильским военным экспертом Давидом Шарпом",
       "category": "russia-ukraine",
       "language": "ru"
+    },
+    {
+      "id": "6fa96be24a03ee672e9d4b2e",
+      "title": "Democrats to combat tariffs in Congress, but have limited sway over Trump's auto rate hikes",
+      "url": "https://www.cbc.ca/news/world/democrats-combat-tariffs-congress-9.7479037?cmp=rss",
+      "original_url": "https://www.cbc.ca/news/world/democrats-combat-tariffs-congress-9.7479037?cmp=rss",
+      "source": "cbc-world",
+      "published_at": "2027-01-01T21:35:00Z",
+      "date_basis": "published",
+      "excerpt": "House and Senate majorities plan to repeal duties on furniture, dairy and other goods next week. But some of his Canadian trade war's most punishing measures may be out of their legislative reach.",
+      "category": "world",
+      "language": "en"
     },
     {
       "id": "6fc6a2ff23696f61053b4db0",
@@ -15470,6 +15530,18 @@
       "language": "ru"
     },
     {
+      "id": "707706049c2e2636d9fadd12",
+      "title": "The rise of the machines in 2027",
+      "url": "https://www.bangkokpost.com/business/general/3380579/the-rise-of-the-machines-in-2027",
+      "original_url": "https://www.bangkokpost.com/business/general/3380579/the-rise-of-the-machines-in-2027",
+      "source": "bangkok-post",
+      "published_at": "2027-01-01T23:00:00Z",
+      "date_basis": "published",
+      "excerpt": "From humanoid robots to small modular reactors, these are the technologies to watch in 2027 as they could reshape the ways local business operate and how Thailand moves forward.",
+      "category": "southeast-asia",
+      "language": "en"
+    },
+    {
       "id": "70baf3e0411ea29322ea90db",
       "title": "REPLAY - Trump hails \"flawless performance\" after US strikes on Cuba",
       "url": "https://www.france24.com/en/video/20261228-replay-trump-hails-flawless-performance-after-us-strikes-on-cuba",
@@ -15491,6 +15563,18 @@
       "date_basis": "published",
       "excerpt": "Trump says ‘nothing imminent’ on Iran, accusing Tehran of ‘misbehaving’ as US officials weigh their next steps.",
       "category": "world",
+      "language": "en"
+    },
+    {
+      "id": "7130b8c9a01e66ef4edbd5b5",
+      "title": "Russia jams Starlink mid-flight, Ukrainian corps says. Its drones lose the link right as they close in on Russian targets",
+      "url": "https://euromaidanpress.com/2027/01/02/russia-jams-starlink-mid-flight-ukrainian-corps-says-its-drones-lose-the-link-right-as-they-close-in-on-russian-targets/",
+      "original_url": "https://euromaidanpress.com/2027/01/02/russia-jams-starlink-mid-flight-ukrainian-corps-says-its-drones-lose-the-link-right-as-they-close-in-on-russian-targets/",
+      "source": "euromaidan",
+      "published_at": "2027-01-01T22:59:59Z",
+      "date_basis": "published",
+      "excerpt": "Links periodically falter as a drone closes in on its target, and crews may lose it, a front-line corps reported on 28 December.",
+      "category": "russia-ukraine",
       "language": "en"
     },
     {
@@ -15806,6 +15890,18 @@
       "language": "en"
     },
     {
+      "id": "73acbe3301d090bb04b02f03",
+      "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+      "original_url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+      "source": "guardian-world",
+      "published_at": "2027-01-01T22:48:52Z",
+      "date_basis": "published",
+      "excerpt": "Britain withdraws staff from Tehran and Israeli military on high alert amid flurry of diplomatic activity Donald Trump reportedly met with top national security advisers on Friday to discuss options for new military strikes on Iran, the Wall Street Journal reported, as a flurry of diplomatic moves unfurled amid rising…",
+      "category": "world",
+      "language": "en"
+    },
+    {
       "id": "73c2e40bd8427aa290c5738d",
       "title": "ICONSIAM countdown live stream: online from 5pm",
       "url": "https://thethaiger.com/news/bangkok/iconsiam-countdown-2027-live-stream-tv-channels-times",
@@ -16070,6 +16166,18 @@
       "language": "et"
     },
     {
+      "id": "752745c42059a7f932763d7c",
+      "title": "Why runaway film productions are moving from Eastern Europe to Thailand",
+      "url": "https://thethaiger.com/news/business/film-productions-leaving-eastern-europe-for-thailand",
+      "original_url": "https://thethaiger.com/news/business/film-productions-leaving-eastern-europe-for-thailand",
+      "source": "thaiger",
+      "published_at": "2027-01-02T00:00:00Z",
+      "date_basis": "published",
+      "excerpt": "Thailand is on track to take in about $308 million from foreign film and television productions in 2026, as Hollywood moves more of its work out of the United States. Foreign productions spent about $231 million in the country from January to September. The full-year forecast puts Thailand ahead of the Czech Republic…",
+      "category": "southeast-asia",
+      "language": "en"
+    },
+    {
       "id": "75541502bb47fdbf4f5e1226",
       "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
       "url": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
@@ -16116,18 +16224,6 @@
       "excerpt": "The 11.92ha project will include an integrated school system from primary to high school levels and a vocational training institution offering elementary, intermediate and college-level programmes.",
       "category": "southeast-asia",
       "language": "en"
-    },
-    {
-      "id": "75b54bb8e2def29c803a753f",
-      "title": "Сербия выбирает президента - без кандидата от партии Вучича",
-      "url": "https://www.dw.com/ru/сербия-выбирает-президента-без-кандидата-от-партии-вучича/a-80300319?maca=rus-rss-ru-all-1126-rdf",
-      "original_url": "https://www.dw.com/ru/сербия-выбирает-президента-без-кандидата-от-партии-вучича/a-80300319?maca=rus-rss-ru-all-1126-rdf",
-      "source": "dw-ru",
-      "published_at": "2026-12-27T09:13:00Z",
-      "date_basis": "updated",
-      "excerpt": "За пост президента на выборах борются Радомир Саичич от \"Студенческого списка\", Ивица Дачич от Социалистической партии и Боголюб Карич - лидер движения \"Сила Сербии\". Эксперты ожидают низкую явку.",
-      "category": "russia-ukraine",
-      "language": "ru"
     },
     {
       "id": "75c40d309006a05b799a7a42",
@@ -16307,18 +16403,6 @@
       "date_basis": "published",
       "excerpt": "From on-the-spot hairstyling to bag-minding services, a growing number of Indonesian entrepreneurs are finding creative ways to make the concertgoing experience hassle-free. But can these unconventional side hustles evolve into sustainable businesses?",
       "category": "southeast-asia",
-      "language": "en"
-    },
-    {
-      "id": "76dcad6c718cfdbb8bd01a86",
-      "title": "Zelensky warns Russia is preparing new attack, says coming night and day could be very difficult",
-      "url": "https://www.ukrinform.net/rubric-ato/4200101-zelensky-warns-russia-is-preparing-new-attack-says-coming-night-and-day-could-be-very-difficult.html",
-      "original_url": "https://www.ukrinform.net/rubric-ato/4200101-zelensky-warns-russia-is-preparing-new-attack-says-coming-night-and-day-could-be-very-difficult.html",
-      "source": "ukrinform",
-      "published_at": "2026-12-29T19:58:00Z",
-      "date_basis": "published",
-      "excerpt": "President Volodymyr Zelensky has stated that, according to intelligence reports, Russia is preparing a new attack, and the coming night and day may be very difficult.",
-      "category": "russia-ukraine",
       "language": "en"
     },
     {
@@ -16547,6 +16631,18 @@
       "date_basis": "published",
       "excerpt": "Location under federal protection after 1921 attack on Greenwood’s Black Wall Street, one of worst racial violence outbreaks in US Donald Trump has designated the site of the 1921 Tulsa race massacre as a national monument, putting the location of one of the most horrific outbreaks of racial violence in the US under…",
       "category": "world",
+      "language": "en"
+    },
+    {
+      "id": "786f8119280b7671df4cd6e9",
+      "title": "Chinese engines power most of Russia’s new jet drones, experts say. Telefly, maker of some, is on none of the four sanctions lists",
+      "url": "https://euromaidanpress.com/2027/01/02/chinese-engines-power-most-of-russias-new-jet-drones-experts-say-telefly-maker-of-some-is-on-none-of-the-four-sanctions-lists/",
+      "original_url": "https://euromaidanpress.com/2027/01/02/chinese-engines-power-most-of-russias-new-jet-drones-experts-say-telefly-maker-of-some-is-on-none-of-the-four-sanctions-lists/",
+      "source": "euromaidan",
+      "published_at": "2027-01-01T22:29:04Z",
+      "date_basis": "published",
+      "excerpt": "One such engine was advertised in China for clearing snow, in a listing that also pitched it for drones.",
+      "category": "russia-ukraine",
       "language": "en"
     },
     {
@@ -16992,18 +17088,6 @@
       "excerpt": "Президент Финляндии Александр Стубб поговорил по телефону с президентом России Владимиром Путиным, сообщили в офисе Стубба.",
       "category": "russia-ukraine",
       "language": "ru"
-    },
-    {
-      "id": "7bcd663f60ec542d4a4579d3",
-      "title": "How are Cubans reacting to the US attack on Havana?",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
-      "original_url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
-      "source": "al-jazeera",
-      "published_at": "2026-12-30T22:42:02Z",
-      "date_basis": "published",
-      "excerpt": "Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.",
-      "category": "world",
-      "language": "en"
     },
     {
       "id": "7bcfa15be884388e1a36e127",
@@ -17594,18 +17678,6 @@
       "language": "en"
     },
     {
-      "id": "80c444eaf635a546dcc50298",
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_campaign=rss&at_medium=RSS",
-      "original_url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "source": "bbc-world",
-      "published_at": "2026-12-26T19:03:59Z",
-      "date_basis": "published",
-      "excerpt": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-      "category": "world",
-      "language": "en"
-    },
-    {
       "id": "80c7c452387ba9ffd37ce5b0",
       "title": "Õnnetus treeningul viis Hispaania tippjooksja jõulude eel haiglasse",
       "url": "https://sport.err.ee/1610234470/onnetus-treeningul-viis-hispaania-tippjooksja-joulude-eel-haiglasse",
@@ -17951,6 +18023,18 @@
       "date_basis": "published",
       "excerpt": "The Ministry of Finance is considering restricting public access to information about company owners, prompting concerns that the move could undermine transparency.",
       "category": "estonia",
+      "language": "en"
+    },
+    {
+      "id": "8311265438b94d75ae943512",
+      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_campaign=rss&at_medium=RSS",
+      "original_url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "published_at": "2027-01-01T19:52:32Z",
+      "date_basis": "published",
+      "excerpt": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+      "category": "world",
       "language": "en"
     },
     {
@@ -18890,6 +18974,18 @@
       "language": "en"
     },
     {
+      "id": "891792a2e8e8d6133f2519e5",
+      "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+      "original_url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+      "source": "guardian-world",
+      "published_at": "2027-01-02T00:48:25Z",
+      "date_basis": "published",
+      "excerpt": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The United States and Israel launched a new round of strikes on Iran early on Saturday morning, Donald Trump confirmed on social media, resuming major military operations in the…",
+      "category": "world",
+      "language": "en"
+    },
+    {
       "id": "892e8ee3318cdb5d91422401",
       "title": "Naiste hüppeturneel jätkus Norra pidu",
       "url": "https://sport.err.ee/1610238052/naiste-huppeturneel-jatkus-norra-pidu",
@@ -18900,42 +18996,6 @@
       "excerpt": "Nelja hüppemäe turnee teisel osavõistlusel Saksamaal Garmisch-Partenkirchenis saavutas naiste lõppvõistlusel esikoha norralanna Anna Odine Ström.",
       "category": "estonia",
       "language": "et"
-    },
-    {
-      "id": "8955c03db3dd4fbab7c9fc7e",
-      "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
-      "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
-      "original_url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
-      "source": "al-jazeera",
-      "published_at": "2026-12-30T20:41:40Z",
-      "date_basis": "published",
-      "excerpt": "President Abelardo de la Espriella has blamed Cuba for supporting groups allegedly behind a series of attacks.",
-      "category": "world",
-      "language": "en"
-    },
-    {
-      "id": "89667f86666cdd906d43028b",
-      "title": "🔴 Follow live: Trump holds press conference after US military strikes on Havana",
-      "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
-      "original_url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
-      "source": "france24",
-      "published_at": "2026-12-28T14:49:57Z",
-      "date_basis": "published",
-      "excerpt": "",
-      "category": "world",
-      "language": "en"
-    },
-    {
-      "id": "8968d3ce1dec5d41f4678e8a",
-      "title": "Here's how much SiriusXM cost in 2020 vs. 2026",
-      "url": "https://www.engadget.com/2352886/how-much-siriusxm-cost-2020-vs-2026/",
-      "original_url": "https://www.engadget.com/2352886/how-much-siriusxm-cost-2020-vs-2026/",
-      "source": "engadget",
-      "published_at": "2026-12-26T21:15:00Z",
-      "date_basis": "published",
-      "excerpt": "The price of SiriusXM has gone up since 2020, but you can still save by taking advantage of trials, snagging promotions and doing some simple negotiating.",
-      "category": "technology",
-      "language": "en"
     },
     {
       "id": "896aa4f4b09619478c38226e",
@@ -19094,18 +19154,6 @@
       "language": "en"
     },
     {
-      "id": "8ab5af46a4be7e66d45daf47",
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-      "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
-      "original_url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
-      "source": "pbs-world",
-      "published_at": "2026-12-26T19:14:07Z",
-      "date_basis": "published",
-      "excerpt": "The 48-hour truce, the first of three planned with U.S. backing over the holidays, officially ended at 21:01 GMT on Friday. Mayor Vitali Klitschko reported the attack on Kyiv an hour later.",
-      "category": "world",
-      "language": "en"
-    },
-    {
       "id": "8ab9559b79c2dfb016183621",
       "title": "Direct threat or pretext: Do US claims of a Cuban drone arsenal hold up?",
       "url": "https://www.france24.com/en/americas/20261229-direct-threat-or-pretext-do-us-claims-cuban-drone-arsenal-hold-up",
@@ -19114,6 +19162,18 @@
       "published_at": "2026-12-29T17:56:02Z",
       "date_basis": "published",
       "excerpt": "US President Donald Trump's administration says the US strikes on Cuba were aimed at destroying an arsenal of drones that posed a “direct threat” to US territory. But an analysis of the photos proffered by US authorities have left experts questioning whether the drones were sufficiently sophisticated to pose a real…",
+      "category": "world",
+      "language": "en"
+    },
+    {
+      "id": "8acc0619184d436489c77a5c",
+      "title": "The U.S. and Israel have launched new strikes against Iran",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+      "original_url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+      "source": "npr-world",
+      "published_at": "2027-01-01T23:48:46Z",
+      "date_basis": "published",
+      "excerpt": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
       "category": "world",
       "language": "en"
     },
@@ -19211,6 +19271,18 @@
       "date_basis": "published",
       "excerpt": "The Asiatique countdown 2027 is a free concert beside the Chao Phraya River on Thursday, December 31, from 7pm to 12.15am. Palmy, Potato, Getsunova and Joey Phuwasit play, with fireworks over the river to follow. A free boat from Sathorn Pier keeps running until 2am, so you can get home without a car. Only four … The…",
       "category": "southeast-asia",
+      "language": "en"
+    },
+    {
+      "id": "8b8137abebf81606ac35da4c",
+      "title": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
+      "original_url": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
+      "source": "guardian-world",
+      "published_at": "2027-01-01T21:59:00Z",
+      "date_basis": "published",
+      "excerpt": "Public helps track down Tristan Lemuel Archer, 37, after Friday morning incident Get our breaking news email, free app or daily news podcast A major manhunt is over after the public helped track down a man being sought by police after the death of a woman in a “serious incident”. Western Australian police were…",
+      "category": "world",
       "language": "en"
     },
     {
@@ -19683,13 +19755,13 @@
     },
     {
       "id": "8e8843be08200e6d478f88f8",
-      "title": "Five people rushed to hospital after truck explodes on Manhattan street",
+      "title": "Manhattan explosion linked to makeshift stove on truck injures eight",
       "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
       "original_url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
       "source": "guardian-world",
-      "published_at": "2027-01-01T19:45:45Z",
+      "published_at": "2027-01-01T21:20:29Z",
       "date_basis": "published",
-      "excerpt": "Vehicle extensively damaged in East Village, New York, but authorities say there does not appear to be any criminality Five people were rushed to the hospital after a box truck exploded on a street in the East Village neighborhood of Manhattan in New York city. The New York police department confirmed that police…",
+      "excerpt": "NYPD says ‘no evidence of nefarious intent’ after apparently accidental blast in East Village, New York Five people were rushed to the hospital after a box truck exploded due to an apparent accident involving a cooking stove on a street in the East Village neighborhood of Manhattan in New York city. The New York…",
       "category": "world",
       "language": "en"
     },
@@ -19726,18 +19798,6 @@
       "published_at": "2026-12-28T11:00:06Z",
       "date_basis": "published",
       "excerpt": "Young IT engineers inspecting data center servers.",
-      "category": "technology",
-      "language": "en"
-    },
-    {
-      "id": "8ed006ead87573913552ee72",
-      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
-      "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
-      "original_url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
-      "source": "decoder",
-      "published_at": "2026-12-26T19:10:36Z",
-      "date_basis": "published",
-      "excerpt": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated…",
       "category": "technology",
       "language": "en"
     },
@@ -20270,6 +20330,18 @@
       "language": "en"
     },
     {
+      "id": "91bca80632ec9b8a77527ecb",
+      "title": "Cuba marks revolution anniversary amid questions over US strikes",
+      "url": "https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-rdf",
+      "original_url": "https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-rdf",
+      "source": "dw-en",
+      "published_at": "2027-01-01T20:48:00Z",
+      "date_basis": "updated",
+      "excerpt": "Cuban officials said a US-struck facility made drones for defense. A US intelligence assessment found Cuba received Chinese and Russian support for drone development but no evidence it was preparing to attack the US.",
+      "category": "world",
+      "language": "en"
+    },
+    {
       "id": "91c33dbdd8a7da363d2a1278",
       "title": "Estonian dealmaking market shows signs of recovery",
       "url": "https://news.err.ee/1610236399/estonian-dealmaking-market-shows-signs-of-recovery",
@@ -20338,18 +20410,6 @@
       "published_at": "2026-12-31T12:27:00Z",
       "date_basis": "updated",
       "excerpt": "Russia and Ukraine have completed the latest stage of a prisoner-of-war exchange, bringing the total number of personnel swapped this week to 1,400. A 48-hour ceasefire to mark the New Year also came into effect.",
-      "category": "world",
-      "language": "en"
-    },
-    {
-      "id": "91f14ff67bf555be9e085a3e",
-      "title": "European security body breaks leadership stalemate that threatened its monitoring role in Ukraine",
-      "url": "https://www.pbs.org/newshour/world/european-security-body-breaks-leadership-stalemate-that-threatened-its-monitoring-role-in-ukraine",
-      "original_url": "https://www.pbs.org/newshour/world/european-security-body-breaks-leadership-stalemate-that-threatened-its-monitoring-role-in-ukraine",
-      "source": "pbs-world",
-      "published_at": "2026-12-26T20:25:00Z",
-      "date_basis": "published",
-      "excerpt": "The governing council of the Organization for Security and Cooperation in Europe unanimously agreed on the countries to chair the security body for the next four years, diplomats said Saturday.",
       "category": "world",
       "language": "en"
     },
@@ -20472,6 +20532,18 @@
       "excerpt": "YouTube 2026 год не оставил простых ответов, и новогодний разговор с Леной Костюченко получился таким же: амбивалентным. Как говорить о потерях и при этом замечать то, что даёт силы? Что может один человек, когда кажется, что от него ничего не зависит? Долго ли ещё решения на войне будут принимать люди, а не…",
       "category": "russia-ukraine",
       "language": "ru"
+    },
+    {
+      "id": "92bbc63c139ca381a4853211",
+      "title": "Murder of 9-year-old Roma girl shocks Hungary",
+      "url": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-all-1573-rdf",
+      "original_url": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-all-1573-rdf",
+      "source": "dw-en",
+      "published_at": "2027-01-01T20:03:00Z",
+      "date_basis": "updated",
+      "excerpt": "The murder of a Roma girl in Hungary has brought back memories of a previous series of murders committed by right-wing terrorists. Prime Minister Peter Magyar is now addressing the issue of antiziganism.",
+      "category": "world",
+      "language": "en"
     },
     {
       "id": "92eb259b1c444c3314e6c161",
@@ -20615,6 +20687,18 @@
       "date_basis": "published",
       "excerpt": "The observation tower at the popular Viru Bog, in Lahemaa National Park, has been closed for reconstruction after an audit identified structural damage caused by subsidence.",
       "category": "estonia",
+      "language": "en"
+    },
+    {
+      "id": "9425b81d8271c22036d54d04",
+      "title": "UK migrant crossings fall to lowest level in six years in 2026",
+      "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+      "original_url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+      "source": "al-jazeera",
+      "published_at": "2027-01-01T22:52:42Z",
+      "date_basis": "published",
+      "excerpt": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
+      "category": "world",
       "language": "en"
     },
     {
@@ -20978,18 +21062,6 @@
       "language": "ru"
     },
     {
-      "id": "95df40294dd75340b2d975ac",
-      "title": "What is Samsung's One UI Home app and do you need it?",
-      "url": "https://www.engadget.com/2352656/samsung-one-ui-home-app-explained/",
-      "original_url": "https://www.engadget.com/2352656/samsung-one-ui-home-app-explained/",
-      "source": "engadget",
-      "published_at": "2026-12-26T19:00:00Z",
-      "date_basis": "published",
-      "excerpt": "You may have noticed this app popping up in your battery usage report.",
-      "category": "technology",
-      "language": "en"
-    },
-    {
       "id": "964517ffafc79a3bf17fe41c",
       "title": "USA ei luba Kerr Kriisat Eestisse enne, kui tal on korvpallileping",
       "url": "https://sport.err.ee/1610236852/usa-ei-luba-kerr-kriisat-eestisse-enne-kui-tal-on-korvpallileping",
@@ -21084,18 +21156,6 @@
       "excerpt": "Stablecoin rules took shape and regulators stepped in, but crypto's market structure bill stalled in the Senate before the midterms.",
       "category": "technology",
       "language": "en"
-    },
-    {
-      "id": "96ef17e313a207be0b170361",
-      "title": "Elektri hind oli tänavu viimase nelja aasta kõrgeim",
-      "url": "https://www.err.ee/1610236885/elektri-hind-oli-tanavu-viimase-nelja-aasta-korgeim",
-      "original_url": "https://www.err.ee/1610236885/elektri-hind-oli-tanavu-viimase-nelja-aasta-korgeim",
-      "source": "err-uudised",
-      "published_at": "2026-12-30T12:55:00Z",
-      "date_basis": "published",
-      "excerpt": "Elektri börsihind oli Eestis tänavu kõrgem kui eelmisel kolmel aastal ning sellega katkes jada, kus iga aastaga keskmine hind langes. Talvisel ajal pole ka lähitulevikus hinnalangust loota, sest soodsamate tootmisvõimsuste rajamine on Eestis praegu keeruline.",
-      "category": "estonia",
-      "language": "et"
     },
     {
       "id": "96f977a59daa1926e4493aca",
@@ -21446,30 +21506,6 @@
       "language": "en"
     },
     {
-      "id": "9a73dda7cc6ea5bc8efb3d11",
-      "title": "Explosions in Dnipro high-rise courtyard kill one and injure several others",
-      "url": "https://www.ukrinform.net/rubric-ato/4200104-explosions-in-dnipro-highrise-courtyard-kill-one-and-injure-several-others.html",
-      "original_url": "https://www.ukrinform.net/rubric-ato/4200104-explosions-in-dnipro-highrise-courtyard-kill-one-and-injure-several-others.html",
-      "source": "ukrinform",
-      "published_at": "2026-12-29T20:34:00Z",
-      "date_basis": "published",
-      "excerpt": "Police are investigating the circumstances and causes of the explosions in the courtyard of a block of flats in the Central District of Dnipro.",
-      "category": "russia-ukraine",
-      "language": "en"
-    },
-    {
-      "id": "9a7a5dab77c99dd304c8c87f",
-      "title": "The One UI 9 security settings you may want to have on",
-      "url": "https://www.engadget.com/2352653/one-ui-9-security-settings-have-on/",
-      "original_url": "https://www.engadget.com/2352653/one-ui-9-security-settings-have-on/",
-      "source": "engadget",
-      "published_at": "2026-12-26T18:45:00Z",
-      "date_basis": "published",
-      "excerpt": "Samsung includes a good number of features that'll help make your phone more secure.",
-      "category": "technology",
-      "language": "en"
-    },
-    {
       "id": "9a98a9e7c2c68706b869e746",
       "title": "Bishop says more than 30 Christians beheaded in Mozambique",
       "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_campaign=rss&at_medium=RSS",
@@ -21551,18 +21587,6 @@
       "date_basis": "published",
       "excerpt": "The dead include seven members of the same family, all of whom were cousins of a Gaza-based Al Jazeera correspondent.",
       "category": "world",
-      "language": "en"
-    },
-    {
-      "id": "9b049813ab9a7a2dc7d1089c",
-      "title": "The reason why your PlayStation 5 has so many firmware updates",
-      "url": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many/",
-      "original_url": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many/",
-      "source": "engadget",
-      "published_at": "2026-12-26T21:30:00Z",
-      "date_basis": "published",
-      "excerpt": "It might seem like your PlayStation 5 is getting way more firmware updates than it needs, but Sony pushes them to your console for several good reasons.",
-      "category": "technology",
       "language": "en"
     },
     {
@@ -22190,18 +22214,6 @@
       "language": "et"
     },
     {
-      "id": "9f3b1dc19cefa8f97b07d61b",
-      "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
-      "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
-      "original_url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
-      "source": "al-jazeera",
-      "published_at": "2026-12-30T19:08:05Z",
-      "date_basis": "published",
-      "excerpt": "A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.",
-      "category": "world",
-      "language": "en"
-    },
-    {
       "id": "9f52fba1c03c333a8dd03587",
       "title": "Ukraine returns 350 POWs from Russian captivity in 2nd stage of New Year's exchange",
       "url": "https://kyivindependent.com/ukraine-returns-350-pows-from-russian-captivity-in-2nd-stage-of-new-years-exchange/",
@@ -22271,6 +22283,18 @@
       "date_basis": "published",
       "excerpt": "The New Mexico Survivors Truth Commission denounces law enforcement failures that helped Epstein evade scrutiny.",
       "category": "world",
+      "language": "en"
+    },
+    {
+      "id": "9fc0e78a95d41816f2841afa",
+      "title": "Cheaper fares put rail at heart of Bangkok's commute",
+      "url": "https://www.bangkokpost.com/thailand/general/3380477/cheaper-fares-put-rail-at-heart-of-bangkoks-commute",
+      "original_url": "https://www.bangkokpost.com/thailand/general/3380477/cheaper-fares-put-rail-at-heart-of-bangkoks-commute",
+      "source": "bangkok-post",
+      "published_at": "2027-01-01T22:20:00Z",
+      "date_basis": "published",
+      "excerpt": "Nearly three decades after Bangkok inaugurated its first elevated electric mass transit system, the government is turning its attention to making the capital's extensive railway network more affordable and reducing commuters' reliance on private vehicles.",
+      "category": "southeast-asia",
       "language": "en"
     },
     {
@@ -22766,18 +22790,6 @@
       "language": "en"
     },
     {
-      "id": "a2a4a3dbc1078608ec7af218",
-      "title": "5 Safari alternatives for those looking to ditch Apple's web browser",
-      "url": "https://www.engadget.com/2354313/safari-alternatives-ditch-apple-browser/",
-      "original_url": "https://www.engadget.com/2354313/safari-alternatives-ditch-apple-browser/",
-      "source": "engadget",
-      "published_at": "2026-12-26T19:15:00Z",
-      "date_basis": "published",
-      "excerpt": "Safari is a solid browser, but alternatives offer better extension support, more AI features and other advantages.",
-      "category": "technology",
-      "language": "en"
-    },
-    {
       "id": "a2abdc28c0f7197ee4db9b6f",
       "title": "Путин в новогоднем обращении назвал участников вторжения в Украину героями и выразил уверенность в победе России",
       "url": "https://novayagazeta.eu/articles/2026/12/31/putin-v-novogodnem-obrashchenii-skazal-o-patriotizme-edinstve-rossiiskogo-obshchestva-i-semeinykh-tsennostiakh-news",
@@ -22822,6 +22834,18 @@
       "published_at": "2027-01-01T01:34:18Z",
       "date_basis": "published",
       "excerpt": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
+      "category": "world",
+      "language": "en"
+    },
+    {
+      "id": "a2e5c644dd42f1c14a315f9f",
+      "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+      "original_url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+      "source": "al-jazeera",
+      "published_at": "2027-01-01T20:41:10Z",
+      "date_basis": "published",
+      "excerpt": "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis.",
       "category": "world",
       "language": "en"
     },
@@ -23174,18 +23198,6 @@
       "language": "ru"
     },
     {
-      "id": "a5dd0c3d7764751fada083e8",
-      "title": "Why doesn't SpaceX's Starship rocket have landing legs?",
-      "url": "https://www.engadget.com/2352646/why-spacex-starship-no-landing-legs/",
-      "original_url": "https://www.engadget.com/2352646/why-spacex-starship-no-landing-legs/",
-      "source": "engadget",
-      "published_at": "2026-12-26T18:30:00Z",
-      "date_basis": "published",
-      "excerpt": "How do you 'catch' a spaceship? And how do you do it consistently?",
-      "category": "technology",
-      "language": "en"
-    },
-    {
       "id": "a5e777847d8113b7784fa146",
       "title": "Литва внесла журналиста Леонида Рагозина в национальный «список Магнитского». В октябре его выдворили из Латвии",
       "url": "https://novayagazeta.eu/articles/2026/12/28/litva-vnesla-zhurnalista-leonida-ragozina-v-natsionalnyi-spisok-magnitskogo-v-oktiabre-ego-vydvorili-iz-latvii-news",
@@ -23196,6 +23208,18 @@
       "excerpt": "Власти Литвы внесли российского журналиста Леонида Рагозина в национальный «список Магнитского». Об этом сам Рагозин сообщил «Медузе», информацию подтвердили в МВД Литвы. С чем связано это решение, не уточняется. Подробности. Аналог американского «закона Магнитского» был принят Сеймом Литвы в 2017 году. Он…",
       "category": "russia-ukraine",
       "language": "ru"
+    },
+    {
+      "id": "a613100ae63c3715277af6f4",
+      "title": "Thousands take part in Dutch new year dive into sea",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+      "original_url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+      "source": "al-jazeera",
+      "published_at": "2027-01-01T20:00:43Z",
+      "date_basis": "published",
+      "excerpt": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
+      "category": "world",
+      "language": "en"
     },
     {
       "id": "a61df4994d7eeb36e41b8a7d",
@@ -23302,18 +23326,6 @@
       "published_at": "2026-12-30T15:14:00Z",
       "date_basis": "updated",
       "excerpt": "ChatGPT and AI-powered astrology apps are challenging India's traditional astrologers. But can technology replace the human trust at the heart of a centuries-old practice?",
-      "category": "world",
-      "language": "en"
-    },
-    {
-      "id": "a6951bff6d16c574fdf3bc92",
-      "title": "Nigeria: At least 20 women killed in second Christmas stampede",
-      "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
-      "original_url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
-      "source": "dw-en",
-      "published_at": "2026-12-26T19:00:00Z",
-      "date_basis": "updated",
-      "excerpt": "At least 20 women were killed in a stampede during a Christmas food distribution in Nigeria's Bauchi State. This is the second deadly incident in Nigeria in two days, following the death of 19 people in Calabar.",
       "category": "world",
       "language": "en"
     },
@@ -23894,6 +23906,18 @@
       "language": "en"
     },
     {
+      "id": "ab2ebc14f5e1b89e2efe2c11",
+      "title": "Ukraine evolves from aid recipient into Canada's economic partner – expert",
+      "url": "https://www.ukrinform.net/rubric-economy/4200888-ukraine-evolves-from-aid-recipient-into-canadas-economic-partner-expert.html",
+      "original_url": "https://www.ukrinform.net/rubric-economy/4200888-ukraine-evolves-from-aid-recipient-into-canadas-economic-partner-expert.html",
+      "source": "ukrinform",
+      "published_at": "2027-01-01T23:29:00Z",
+      "date_basis": "published",
+      "excerpt": "During the war, Ukraine has transformed itself from a major recipient of international aid into a mutually beneficial economic partner.",
+      "category": "russia-ukraine",
+      "language": "en"
+    },
+    {
       "id": "ab37f0c9d8c11d9b27a30c50",
       "title": "Trump revives anti-communist Cold War law",
       "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-rdf",
@@ -23902,18 +23926,6 @@
       "published_at": "2027-01-01T06:10:00Z",
       "date_basis": "updated",
       "excerpt": "US President Trump's revival of a rarely used anti-communist law has raised concerns over potential curbs on US political dissent. What critics called an attack on free speech, he said is a national security issue.",
-      "category": "world",
-      "language": "en"
-    },
-    {
-      "id": "ab59fcb324100d1cb8004a24",
-      "title": "Coroner urges action on ‘harmful algorithms’ after death of girl, 14",
-      "url": "https://www.theguardian.com/technology/2026/dec/29/coroner-urges-action-on-harmful-algorithms-after-death-of-girl-14",
-      "original_url": "https://www.theguardian.com/technology/2026/dec/29/coroner-urges-action-on-harmful-algorithms-after-death-of-girl-14",
-      "source": "guardian-world",
-      "published_at": "2026-12-29T13:23:33Z",
-      "date_basis": "published",
-      "excerpt": "Government and Ofcom asked to respond to safety concerns over TikTok content that may have contributed to Adriana Retyte taking her own life A coroner has asked the government to answer concerns that “harmful algorithms” are still pushing dangerous content to children despite new online safety laws, after a…",
       "category": "world",
       "language": "en"
     },
@@ -24082,6 +24094,18 @@
       "published_at": "2026-12-31T08:55:37Z",
       "date_basis": "published",
       "excerpt": "After 48 years of serving as the eyes and ears of the United Nations in southern Lebanon, the UNIFIL peacekeeping mission is preparing to pack up and leave. Fears are growing over a security vacuum in the country's southernmost region, where Hezbollah and Israel remain locked in conflict. Without international…",
+      "category": "world",
+      "language": "en"
+    },
+    {
+      "id": "acc8b581ee04bdb0804050b2",
+      "title": "Explosions reported in Tel Aviv and Jerusalem",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+      "original_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+      "source": "al-jazeera",
+      "published_at": "2027-01-02T00:24:43Z",
+      "date_basis": "published",
+      "excerpt": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
       "category": "world",
       "language": "en"
     },
@@ -24530,18 +24554,6 @@
       "language": "ru"
     },
     {
-      "id": "af738f71a978fc14473a0fb3",
-      "title": "The risks of using old lithium-ion batteries you should know about",
-      "url": "https://www.engadget.com/2352666/using-old-lithium-ion-battery-risks/",
-      "original_url": "https://www.engadget.com/2352666/using-old-lithium-ion-battery-risks/",
-      "source": "engadget",
-      "published_at": "2026-12-26T19:45:00Z",
-      "date_basis": "published",
-      "excerpt": "Batteries don't last forever.",
-      "category": "technology",
-      "language": "en"
-    },
-    {
       "id": "af9af69157fd26b51a0fa126",
       "title": "Военные аэродромы в Краснодарском крае и Адыгее атакованы ВСУ",
       "url": "https://www.dw.com/ru/военные-аэродромы-в-краснодарском-крае-и-адыгее-атакованы-всу/a-80300465?maca=rus-rss-ru-all-1126-rdf",
@@ -24674,18 +24686,6 @@
       "language": "en"
     },
     {
-      "id": "b05e561751aaa751e86deca3",
-      "title": "What happens when Russia’s Dan-T missile launches from Yak-130M combat trainer jet instead of helicopter? Ukrainian expert sees 20–25% range gain, and catch",
-      "url": "https://euromaidanpress.com/2026/12/26/what-happens-when-russias-dan-t-missile-launches-from-yak-130m-combat-trainer-jet-instead-of-helicopter-ukrainian-expert-sees-20-25-range-gain-and-catch/",
-      "original_url": "https://euromaidanpress.com/2026/12/26/what-happens-when-russias-dan-t-missile-launches-from-yak-130m-combat-trainer-jet-instead-of-helicopter-ukrainian-expert-sees-20-25-range-gain-and-catch/",
-      "source": "euromaidan",
-      "published_at": "2026-12-26T21:28:23Z",
-      "date_basis": "published",
-      "excerpt": "He explained how much farther the missile could then fly, why air defense would struggle to reach it, and what still holds Russia back.",
-      "category": "russia-ukraine",
-      "language": "en"
-    },
-    {
       "id": "b0799ed87ab48a9049d0a66b",
       "title": "Defense minister: Russia keeps pushing boundaries to sow confusion",
       "url": "https://news.err.ee/1610234725/defense-minister-russia-keeps-pushing-boundaries-to-sow-confusion",
@@ -24742,6 +24742,18 @@
       "published_at": "2027-01-01T16:24:00Z",
       "date_basis": "updated",
       "excerpt": "The first US pope said neither \"the worship of power\" nor accelerating technological progress can guarantee the salvation the world needs. He added that \"the thirst for peace and freedom is growing.\"",
+      "category": "world",
+      "language": "en"
+    },
+    {
+      "id": "b0fb13396b900fb566ffbd1f",
+      "title": "New U.S. and Israeli strikes on Iran put regional allies on edge",
+      "url": "https://www.pbs.org/newshour/show/new-u-s-and-israeli-strikes-on-iran-put-regional-allies-on-edge",
+      "original_url": "https://www.pbs.org/newshour/show/new-u-s-and-israeli-strikes-on-iran-put-regional-allies-on-edge",
+      "source": "pbs-world",
+      "published_at": "2027-01-01T23:56:36Z",
+      "date_basis": "published",
+      "excerpt": "President Trump said the U.S. launched a new \"missile, aerial and drone attack\" in Iran on Friday. An Iranian news agency reports there were three explosions heard in Mashhad, Iran. Other reports indicated there were several explosions heard in central Tehran. William Brangham discussed the latest with former State…",
       "category": "world",
       "language": "en"
     },
@@ -25178,6 +25190,18 @@
       "language": "ru"
     },
     {
+      "id": "b409bce5158cdfd7a5410463",
+      "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
+      "original_url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
+      "source": "guardian-world",
+      "published_at": "2027-01-01T21:32:45Z",
+      "date_basis": "published",
+      "excerpt": "Governor responds by resubmitting request to commute death sentences of all 548 people on state’s death row California’s supreme court has blocked the outgoing governor, Gavin Newsom, from carrying out mass commutations for hundreds of people with death sentences. In November, in one of his final major acts in office,…",
+      "category": "world",
+      "language": "en"
+    },
+    {
       "id": "b40a495c7f610bbbcf63daca",
       "title": "Paide Linnameeskond tõi tagatuppa tuttava näo",
       "url": "https://sport.err.ee/1610237989/paide-linnameeskond-toi-tagatuppa-tuttava-nao",
@@ -25344,6 +25368,30 @@
       "excerpt": "Израильская разведка сообщила Трампу, что Иран якобы поставил дроны на Кубу для возможных атак на США, в том числе на Мар-а-Лаго. Однако американские спецслужбы не подтвердили эти сведения, пишет Reuters.",
       "category": "russia-ukraine",
       "language": "ru"
+    },
+    {
+      "id": "b5931edbbdeecb2e5cd276ce",
+      "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+      "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
+      "original_url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
+      "source": "al-jazeera",
+      "published_at": "2027-01-01T23:32:57Z",
+      "date_basis": "published",
+      "excerpt": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.",
+      "category": "world",
+      "language": "en"
+    },
+    {
+      "id": "b5cee4c81120e73f56e7682e",
+      "title": "Inside the mind of Saddam Hussein: An FBI interrogator's account",
+      "url": "https://www.pbs.org/newshour/video/compass-points/2027/01/inside-the-mind-of-saddam-hussein-an-fbi-interrogators-account",
+      "original_url": "https://www.pbs.org/newshour/video/compass-points/2027/01/inside-the-mind-of-saddam-hussein-an-fbi-interrogators-account",
+      "source": "pbs-world",
+      "published_at": "2027-01-02T00:30:23Z",
+      "date_basis": "published",
+      "excerpt": "It has been 20 years since Saddam Hussein was brought to justice, and the legal case was largely built by a single FBI investigator. On a special edition of Compass Points, Nick Schifrin gets an intimate look at the motivations, mindset and perceived madness of Saddam Hussein with never-before-heard details from the…",
+      "category": "world",
+      "language": "en"
     },
     {
       "id": "b5d25e66a9cf248ebfcc5962",
@@ -25886,18 +25934,6 @@
       "language": "en"
     },
     {
-      "id": "b8f028732031ed17a7143c35",
-      "title": "Microsoft Edge has a built-in feature that can read your articles out loud",
-      "url": "https://www.engadget.com/2352669/microsoft-edge-built-in-feature-read-articles-out-loud/",
-      "original_url": "https://www.engadget.com/2352669/microsoft-edge-built-in-feature-read-articles-out-loud/",
-      "source": "engadget",
-      "published_at": "2026-12-26T20:00:00Z",
-      "date_basis": "published",
-      "excerpt": "The Read Aloud feature in Microsoft's Edge browser can make it easier to take in information, both on your computer and on your phone.",
-      "category": "technology",
-      "language": "en"
-    },
-    {
       "id": "b9048112badad05b6ec5c9fd",
       "title": "ERR drops Vienna Philharmonic New Year's Concert broadcast",
       "url": "https://news.err.ee/1610237128/err-drops-vienna-philharmonic-new-year-s-concert-broadcast",
@@ -25920,30 +25956,6 @@
       "excerpt": "2027. aastal jõustub rahandusministeeriumi valdkonnas mitu seadusemuudatust, mis puudutavad nii inimesi kui ka ettevõtteid. Muu hulgas taastuvad teise pensionisambaga taasliitujate maksed, vähenevad ettevõtete kestlikkusaruandluse kohustused ja muutuvad käibemaksureeglid.",
       "category": "estonia",
       "language": "et"
-    },
-    {
-      "id": "b92c4bae24618bbb78e34e6e",
-      "title": "How Brick is supposed to help stop you from doomscrolling",
-      "url": "https://www.engadget.com/2352676/how-brick-help-stop-from-droomscrolling/",
-      "original_url": "https://www.engadget.com/2352676/how-brick-help-stop-from-droomscrolling/",
-      "source": "engadget",
-      "published_at": "2026-12-26T19:15:00Z",
-      "date_basis": "published",
-      "excerpt": "For when those screen time apps just aren't cutting it.",
-      "category": "technology",
-      "language": "en"
-    },
-    {
-      "id": "b96a743a855bcbd0d7ae9d6b",
-      "title": "В Нигерии за два дня 39 человек погибли в давке из-за рождественской раздачи продуктов",
-      "url": "https://meduza.io/news/2026/12/26/v-nigerii-za-dva-dnya-39-chelovek-pogibli-v-davke-iz-za-rozhdestvenskoy-razdachi-produktov",
-      "original_url": "https://meduza.io/news/2026/12/26/v-nigerii-za-dva-dnya-39-chelovek-pogibli-v-davke-iz-za-rozhdestvenskoy-razdachi-produktov",
-      "source": "meduza",
-      "published_at": "2026-12-26T18:15:11Z",
-      "date_basis": "published",
-      "excerpt": "По меньшей мере 20 человек погибли в нигерийском штате Баучи в давке у резиденции губернатора. Тысячи людей собрались там на ежегодную рождественскую раздачу продуктов.",
-      "category": "russia-ukraine",
-      "language": "ru"
     },
     {
       "id": "b976109ba99e06f6aabd991b",
@@ -25979,6 +25991,18 @@
       "date_basis": "published",
       "excerpt": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
       "category": "world",
+      "language": "en"
+    },
+    {
+      "id": "b9e3d9c0231231d2986d3c18",
+      "title": "'We are victims': Vendors at iconic Kuala Lumpur market rue slow business amid redevelopment woes",
+      "url": "https://www.channelnewsasia.com/asia/malaysia-kl-chow-kit-market-raja-bot-redevelopment-6741211",
+      "original_url": "https://www.channelnewsasia.com/asia/malaysia-kl-chow-kit-market-raja-bot-redevelopment-6741211",
+      "source": "cna-asia",
+      "published_at": "2027-01-01T22:00:00Z",
+      "date_basis": "published",
+      "excerpt": "Traders at the redeveloped Chow Kit Market blame low footfall on a lack of promotion and parking lots.",
+      "category": "southeast-asia",
       "language": "en"
     },
     {
@@ -26114,18 +26138,6 @@
       "language": "en"
     },
     {
-      "id": "bae5ac061fe60fcf99404529",
-      "title": "Polish Army Says Airspace Breached by Russian Drone",
-      "url": "https://www.themoscowtimes.com/2026/12/26/polish-army-says-airspace-breached-by-russian-drone-a812621",
-      "original_url": "https://www.themoscowtimes.com/2026/12/26/polish-army-says-airspace-breached-by-russian-drone-a812621",
-      "source": "moscow-times",
-      "published_at": "2026-12-26T20:55:51Z",
-      "date_basis": "published",
-      "excerpt": "The army said that a search team had been sent out to look for the object, which they believed had fallen around 12 km south of Hrubieszow in southeastern Poland.",
-      "category": "russia-ukraine",
-      "language": "en"
-    },
-    {
       "id": "bafb4b23fed87bcb09ec7477",
       "title": "Экс-премьера Бангладеш Шейх Хасину не пустили на родину. Она намерена попытаться пересечь границу еще раз",
       "url": "https://www.bbc.com/russian/articles/c9lyy5kglre3o?at_campaign=rss&at_medium=RSS",
@@ -26184,6 +26196,18 @@
       "excerpt": "Eesti korvpallikoondislased Henri Drell ja Kristian Kullamäe olid kolmapäeval võistlustules eurosarja EuroCup raames. Kui Kullamäe teenis võidu, siis Drell pidi leppima kaotusega.",
       "category": "estonia",
       "language": "et"
+    },
+    {
+      "id": "bb38780844b720502ccb314a",
+      "title": "Live updates: U.S., Israel launch new strikes against Iran",
+      "url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
+      "original_url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
+      "source": "pbs-world",
+      "published_at": "2027-01-02T00:00:21Z",
+      "date_basis": "published",
+      "excerpt": "President Donald Trump said Friday that the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict. Here's the latest.",
+      "category": "world",
+      "language": "en"
     },
     {
       "id": "bb4d5f31f3f3d10e2cf12cf9",
@@ -26654,6 +26678,18 @@
       "language": "en"
     },
     {
+      "id": "be99c0737e5e7b4092ebcaaf",
+      "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
+      "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+      "original_url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+      "source": "al-jazeera",
+      "published_at": "2027-01-01T23:14:56Z",
+      "date_basis": "published",
+      "excerpt": "Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.",
+      "category": "world",
+      "language": "en"
+    },
+    {
       "id": "bea141ea79cdc3cc7726d645",
       "title": "Air defenses destroy four more cruise missiles and three Filin missiles over Ukraine",
       "url": "https://www.ukrinform.net/rubric-ato/4200322-air-defenses-destroy-four-more-cruise-missiles-and-three-filin-missiles-over-ukraine.html",
@@ -26686,18 +26722,6 @@
       "published_at": "2026-12-29T23:18:46Z",
       "date_basis": "published",
       "excerpt": "Russia targeted Kyiv in a ballistic missile attack, striking a social services building overnight on Dec. 30, authorities reported.",
-      "category": "russia-ukraine",
-      "language": "en"
-    },
-    {
-      "id": "bef23c13ee61ee9f75ed0182",
-      "title": "First Lady attends opening of new home for family raising eight children in Chernivtsi",
-      "url": "https://www.ukrinform.net/rubric-society/4199784-first-lady-attends-opening-of-new-home-for-family-raising-eight-children-in-chernivtsi.html",
-      "original_url": "https://www.ukrinform.net/rubric-society/4199784-first-lady-attends-opening-of-new-home-for-family-raising-eight-children-in-chernivtsi.html",
-      "source": "ukrinform",
-      "published_at": "2026-12-29T22:41:00Z",
-      "date_basis": "published",
-      "excerpt": "Ukraine’s First Lady Olena Zelenska has visited the Chernivtsi region on a working trip. In Chernivtsi, she attended the opening of a new family-type children’s home that provides care for eight children.",
       "category": "russia-ukraine",
       "language": "en"
     },
@@ -27110,6 +27134,18 @@
       "language": "en"
     },
     {
+      "id": "c1e4a71d65c76fe4731a7691",
+      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+      "url": "https://e.vnexpress.net/news/news/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting-5162737.html",
+      "original_url": "https://e.vnexpress.net/news/news/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting-5162737.html",
+      "source": "vnexpress-en",
+      "published_at": "2027-01-02T00:15:56Z",
+      "date_basis": "published",
+      "excerpt": "U.S. and Israel struck targets in Iran on Friday in a major resumption of military hostilities after months of deadlocked talks over the Strait of Hormuz and Tehran's nuclear program.",
+      "category": "southeast-asia",
+      "language": "en"
+    },
+    {
       "id": "c1ec42bed3222099d89783a7",
       "title": "Cuba breaks off diplomatic ties with US",
       "url": "https://e.vnexpress.net/news/news/cuba-breaks-off-diplomatic-ties-with-us-5161252.html",
@@ -27194,6 +27230,18 @@
       "language": "ru"
     },
     {
+      "id": "c2420bcb03338d6123013f55",
+      "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
+      "original_url": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
+      "source": "guardian-world",
+      "published_at": "2027-01-02T00:17:54Z",
+      "date_basis": "published",
+      "excerpt": "Passengers used slides to get off plane at Fort Lauderdale-Hollywood international airport A JetBlue plane slid partially off a Florida airport runway on Friday after landing with a nose gear failure, authorities said. Passengers aboard the Airbus A320 used slides to get off the plane at Fort Lauderdale-Hollywood…",
+      "category": "world",
+      "language": "en"
+    },
+    {
       "id": "c24cda9e3b538db0b6e713c2",
       "title": "Floods, mudslides and a tornado: New Year's storms cause chaos across California",
       "url": "https://www.france24.com/en/americas/20261231-floods-mudslides-and-a-tornado-new-year-s-storms-cause-chaos-across-california",
@@ -27240,6 +27288,18 @@
       "excerpt": "",
       "category": "russia-ukraine",
       "language": "ru"
+    },
+    {
+      "id": "c2b53be1da8e1fcc636aa4a6",
+      "title": "Viipekeelsed uudised",
+      "url": "https://www.err.ee/1610238433/viipekeelsed-uudised",
+      "original_url": "https://www.err.ee/1610238433/viipekeelsed-uudised",
+      "source": "err-uudised",
+      "published_at": "2027-01-01T17:45:00Z",
+      "date_basis": "published",
+      "excerpt": "",
+      "category": "estonia",
+      "language": "et"
     },
     {
       "id": "c2c86a8d736104d375d4ca55",
@@ -27734,18 +27794,6 @@
       "language": "ru"
     },
     {
-      "id": "c599abef6b97c8a0dc8854f0",
-      "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
-      "url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
-      "original_url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
-      "source": "al-jazeera",
-      "published_at": "2026-12-30T18:56:01Z",
-      "date_basis": "published",
-      "excerpt": "Havana's state-owned cobalt and nickel reserves are among the resources Trump could target for investment.",
-      "category": "world",
-      "language": "en"
-    },
-    {
       "id": "c5c45c901c9f23896e26dc7e",
       "title": "AI agents could be tasked with running disinformation drives, experts warn",
       "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
@@ -27959,6 +28007,18 @@
       "date_basis": "published",
       "excerpt": "HCM City must move beyond importing and assembling foreign equipment to master core technologies and build a domestic value chain if it wants to become a regional robotics hub, experts say.",
       "category": "southeast-asia",
+      "language": "en"
+    },
+    {
+      "id": "c6e874d0290323dcfa7ceb3d",
+      "title": "Trump says US and Israel have resumed strikes on Iran",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+      "original_url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+      "source": "al-jazeera",
+      "published_at": "2027-01-01T23:42:40Z",
+      "date_basis": "published",
+      "excerpt": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+      "category": "world",
       "language": "en"
     },
     {
@@ -28478,18 +28538,6 @@
       "language": "en"
     },
     {
-      "id": "cc38a0d9bddcb98e20c498db",
-      "title": "Police trace B70 million betting transfers to Guntouch",
-      "url": "https://www.bangkokpost.com/thailand/general/3378939/police-trace-b70-million-betting-transfers-to-guntouch",
-      "original_url": "https://www.bangkokpost.com/thailand/general/3378939/police-trace-b70-million-betting-transfers-to-guntouch",
-      "source": "bangkok-post",
-      "published_at": "2026-12-26T22:03:00Z",
-      "date_basis": "published",
-      "excerpt": "Cybercrime police have traced more than 70 million baht in transfers to influencer Guntouch Pongpaiboonwet through a suspected USABET online gambling network.",
-      "category": "southeast-asia",
-      "language": "en"
-    },
-    {
       "id": "cc47dac00fb008a8b93f5e43",
       "title": "Huge storm slams California, flooding towns and prompting Yosemite to close",
       "url": "https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite",
@@ -28718,6 +28766,18 @@
       "language": "en"
     },
     {
+      "id": "cdf53ab5e3f4ef26cb1eb727",
+      "title": "Kreeka keelab alla 15-aastastel sotsiaalmeedia kasutamise",
+      "url": "https://www.err.ee/1610238436/kreeka-keelab-alla-15-aastastel-sotsiaalmeedia-kasutamise",
+      "original_url": "https://www.err.ee/1610238436/kreeka-keelab-alla-15-aastastel-sotsiaalmeedia-kasutamise",
+      "source": "err-uudised",
+      "published_at": "2027-01-01T20:41:00Z",
+      "date_basis": "published",
+      "excerpt": "Kreeka kehtestab 2027. aasta algusest alla 15-aastastele sotsiaalmeedia kasutamise keelu. Sellega saab Kreekast esimene Euroopa Liidu riik, mis rakendab sotsiaalmeedia kasutamisele riikliku vanusepiirangu.",
+      "category": "estonia",
+      "language": "et"
+    },
+    {
       "id": "cdf89816d09cf718b53dfa84",
       "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
       "url": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
@@ -28800,18 +28860,6 @@
       "excerpt": "В Вашингтоне заявили, что удар по целям на Кубе ликвидировал программу производства дронов и ракет. Почему Дональд Трамп решился на атаку именно сейчас - и возможна ли смена режима по \"венесуэльскому сценарию\"?",
       "category": "russia-ukraine",
       "language": "ru"
-    },
-    {
-      "id": "ce64a8b403b39a785b49a83e",
-      "title": "Greece to enforce social media ban for under-15s from January 1",
-      "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
-      "original_url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
-      "source": "al-jazeera",
-      "published_at": "2026-12-30T20:35:04Z",
-      "date_basis": "published",
-      "excerpt": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.",
-      "category": "world",
-      "language": "en"
     },
     {
       "id": "ce7f11ce369587a8e74bd9be",
@@ -29102,6 +29150,18 @@
       "language": "en"
     },
     {
+      "id": "d0cab59650a57ec7691fde2a",
+      "title": "DR Congo and rebel alliance agree to month-long ceasefire",
+      "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
+      "original_url": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
+      "source": "france24",
+      "published_at": "2027-01-01T21:31:53Z",
+      "date_basis": "published",
+      "excerpt": "In eastern DR Congo, the government and Rwanda-backed rebels agree to a month-long humanitarian truce aimed at allowing aid to reach civilians caught in the conflict. Meanwhile, in Mauritania, rising costs are fuelling a bread supply crisis, squeezing bakers and retailers and making it harder for residents to access…",
+      "category": "world",
+      "language": "en"
+    },
+    {
       "id": "d0fdebc6709838596304636e",
       "title": "Myanmar 2026: A Year of Counterfeit Legitimacy",
       "url": "https://www.irrawaddy.com/opinion/commentary/myanmar-2026-a-year-of-counterfeit-legitimacy.html",
@@ -29124,18 +29184,6 @@
       "excerpt": "Число беженцев, получающих базовое социальное пособие в Германии, сократилось до менее миллиона. Глава Федерального агентства по труду Андреа Налес связывает это с успехом программы Jobturbo.",
       "category": "russia-ukraine",
       "language": "ru"
-    },
-    {
-      "id": "d177acc5a9641b4f73deca48",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "original_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "source": "techcrunch-ai",
-      "published_at": "2026-12-26T18:25:12Z",
-      "date_basis": "published",
-      "excerpt": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "category": "technology",
-      "language": "en"
     },
     {
       "id": "d18b71a7d57cb39046b7eb67",
@@ -29279,6 +29327,18 @@
       "date_basis": "published",
       "excerpt": "Artificial intelligence has become an established part of the art world and will play an increasingly important role in its future, but traditional art forms are unlikely to disappear, Estonian art historian Harry Liivrand says.",
       "category": "estonia",
+      "language": "en"
+    },
+    {
+      "id": "d2be5165a94718d6edd50a6f",
+      "title": "AI will heighten fake news threat, agency cautions",
+      "url": "https://www.bangkokpost.com/thailand/general/3380474/ai-will-heighten-fake-news-threat-agency-cautions",
+      "original_url": "https://www.bangkokpost.com/thailand/general/3380474/ai-will-heighten-fake-news-threat-agency-cautions",
+      "source": "bangkok-post",
+      "published_at": "2027-01-01T21:16:00Z",
+      "date_basis": "published",
+      "excerpt": "AI is expected to play a greater role in spreading online disinformation this year, with fabricated content becoming increasingly sophisticated, says the Anti-Fake News Centre Thailand.",
+      "category": "southeast-asia",
       "language": "en"
     },
     {
@@ -29450,6 +29510,18 @@
       "language": "en"
     },
     {
+      "id": "d40a4ed05da70f35d02a549e",
+      "title": "Avalanches kill dozens in the Indian Himalayas",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+      "original_url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+      "source": "npr-world",
+      "published_at": "2027-01-01T23:13:48Z",
+      "date_basis": "published",
+      "excerpt": "Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week.",
+      "category": "world",
+      "language": "en"
+    },
+    {
       "id": "d4446588346bb45c0612d1fc",
       "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
       "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
@@ -29555,6 +29627,18 @@
       "date_basis": "published",
       "excerpt": "Norris, who won his first F1 title with McLaren in ‌2025, was ​awarded an MBE for services to motorsport and charity.",
       "category": "world",
+      "language": "en"
+    },
+    {
+      "id": "d543d2493ce669304e4fb510",
+      "title": "War update: 44 clashes on front lines, most on Pokrovsk axis",
+      "url": "https://www.ukrinform.net/rubric-ato/4201050-war-update-44-clashes-on-front-lines-most-on-pokrovsk-axis.html",
+      "original_url": "https://www.ukrinform.net/rubric-ato/4201050-war-update-44-clashes-on-front-lines-most-on-pokrovsk-axis.html",
+      "source": "ukrinform",
+      "published_at": "2027-01-01T20:56:00Z",
+      "date_basis": "published",
+      "excerpt": "Since the beginning of January 1, despite the announced ceasefire, Ukrainian forces have engaged Russian invaders in 44 combat clashes along the front line.",
+      "category": "russia-ukraine",
       "language": "en"
     },
     {
@@ -29786,6 +29870,18 @@
       "language": "en"
     },
     {
+      "id": "d69164661a5297c51b124b43",
+      "title": "US, Israel launch new strikes on Iran",
+      "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf",
+      "original_url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf",
+      "source": "dw-en",
+      "published_at": "2027-01-01T23:52:00Z",
+      "date_basis": "updated",
+      "excerpt": "Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US.",
+      "category": "world",
+      "language": "en"
+    },
+    {
       "id": "d6950a29f56dcd0f79f60da3",
       "title": "Banks Must Pay for Cyberattack Losses When at Fault, Cambodian Banking Association Reaffirms",
       "url": "https://cambodiainvestmentreview.com/2026/12/30/banks-must-pay-for-cyberattack-losses-when-at-fault-cambodian-banking-association-reaffirms/",
@@ -29976,6 +30072,18 @@
       "excerpt": "Jäähoki juunioride maailmameistrivõistluste eel soojendusturniiril jõhkra vea ohvriks langenud 18-aastane norralane Casper Kjölmoeni viibib raske kaelavigastuse tõttu jätkuvalt haiglaravil.",
       "category": "estonia",
       "language": "et"
+    },
+    {
+      "id": "d777fbf12d25f708b2ece51b",
+      "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+      "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+      "original_url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+      "source": "al-jazeera",
+      "published_at": "2027-01-01T19:59:05Z",
+      "date_basis": "published",
+      "excerpt": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
+      "category": "world",
+      "language": "en"
     },
     {
       "id": "d77acaeeb53672770514d2fe",
@@ -30470,6 +30578,18 @@
       "language": "en"
     },
     {
+      "id": "da5ec29ff01cdae66bbe0f8d",
+      "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+      "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+      "original_url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+      "source": "al-jazeera",
+      "published_at": "2027-01-01T23:37:25Z",
+      "date_basis": "published",
+      "excerpt": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+      "category": "world",
+      "language": "en"
+    },
+    {
       "id": "da7437e61e13c26a03ffdc71",
       "title": "Cherkasy region attacked with Russian ballistic missiles overnight, critical infrastructure facility damaged",
       "url": "https://www.ukrinform.net/rubric-ato/4200199-cherkasy-region-attacked-with-russian-ballistic-missiles-overnight-critical-infrastructure-facility-damaged.html",
@@ -30674,18 +30794,6 @@
       "language": "en"
     },
     {
-      "id": "dc83b54108296d1a919e0b4d",
-      "title": "Zelensky says those who stayed silent on Ukraine for years are now defending Cuba loudly",
-      "url": "https://www.ukrinform.net/rubric-polytics/4200116-zelensky-says-those-who-stayed-silent-on-ukraine-for-years-are-now-defending-cuba-loudly.html",
-      "original_url": "https://www.ukrinform.net/rubric-polytics/4200116-zelensky-says-those-who-stayed-silent-on-ukraine-for-years-are-now-defending-cuba-loudly.html",
-      "source": "ukrinform",
-      "published_at": "2026-12-29T21:32:00Z",
-      "date_basis": "published",
-      "excerpt": "At a time when Russia is preparing a new attack on Ukraine, President Volodymyr Zelensky has called on the world not to ignore the Russian Federation’s actions, and also noted that those who have not spoken out in defence of Ukraine for years are now actively speaking out in defence of Cuba.",
-      "category": "russia-ukraine",
-      "language": "en"
-    },
-    {
       "id": "dc8b660ce76d88bc17da6cfa",
       "title": "Ukraine reports Starshield disruptions on Zaporizhzhia front, Russian electronic warfare suspected",
       "url": "https://kyivindependent.com/ukraine-reports-starshield-disruptions-on-zaporizhzhia-front-russian-electronic-warfare-suspected/",
@@ -30734,18 +30842,6 @@
       "language": "et"
     },
     {
-      "id": "dcc3b8c12ceb67a3b16e6580",
-      "title": "US allies’ response to Cuba attack is divided, and wary of causing diplomatic offence",
-      "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
-      "original_url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
-      "source": "guardian-world",
-      "published_at": "2026-12-29T13:28:39Z",
-      "date_basis": "published",
-      "excerpt": "Countries unwilling to condemn strikes as a breach of international law, while making general statements over need to uphold it US attack on Cuba – latest updates Faced by what has been widely described by international lawyers as a self-evident act of unlawful aggression by the US against Cuba, the response of…",
-      "category": "world",
-      "language": "en"
-    },
-    {
       "id": "dcef1f9345d7e30289cbb015",
       "title": "Russia and Ukraine POW exchange underway in Belarus",
       "url": "https://www.dw.com/en/russia-and-ukraine-pow-exchange-underway-in-belarus/a-80320855?maca=en-rss-en-all-1573-rdf",
@@ -30792,18 +30888,6 @@
       "excerpt": "Губернатор винит жителей в «неорганизованности», а глава Минстроя недоволен подъездами",
       "category": "russia-ukraine",
       "language": "ru"
-    },
-    {
-      "id": "dd1ea3d549aa19aa2d1e7bbe",
-      "title": "NHL: ümmarguse tähiseni jõudnud Forsberg aitas Predatorsi võidule",
-      "url": "https://sport.err.ee/1610237038/nhl-ummarguse-tahiseni-joudnud-forsberg-aitas-predatorsi-voidule",
-      "original_url": "https://sport.err.ee/1610237038/nhl-ummarguse-tahiseni-joudnud-forsberg-aitas-predatorsi-voidule",
-      "source": "err-uudised",
-      "published_at": "2026-12-30T12:51:00Z",
-      "date_basis": "published",
-      "excerpt": "Jäähokiliigas NHL alistas Nashville Predators karistusvisetega 5:4 Tampa Bay Lightningu. Otsustava bulliti tabas Filip Forsberg, kes jõudis selles mängus ka ümmarguse tähiseni.",
-      "category": "estonia",
-      "language": "et"
     },
     {
       "id": "dd21614769e1f4a879ef8d7f",
@@ -31322,18 +31406,6 @@
       "language": "ru"
     },
     {
-      "id": "e104c12226e9d661bf3c7703",
-      "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
-      "original_url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
-      "source": "al-jazeera",
-      "published_at": "2026-12-30T21:00:10Z",
-      "date_basis": "published",
-      "excerpt": "Trump seems to have thrown his weight behind Beijing on the issue.",
-      "category": "world",
-      "language": "en"
-    },
-    {
       "id": "e14521884bcef202eedcfdee",
       "title": "Ukraine war latest: Putin confesses to missile incursion in call with Finnish president",
       "url": "https://kyivindependent.com/ukraine-war-latest-putin-confesses-to-missile-incursion-in-call-with-finnish-president/",
@@ -31550,18 +31622,6 @@
       "language": "en"
     },
     {
-      "id": "e293bf035baa5632941575a0",
-      "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-      "url": "https://www.pbs.org/newshour/world/israeli-leader-warns-against-immediate-threat-as-latest-anti-government-protest-begins",
-      "original_url": "https://www.pbs.org/newshour/world/israeli-leader-warns-against-immediate-threat-as-latest-anti-government-protest-begins",
-      "source": "pbs-world",
-      "published_at": "2026-12-26T20:01:29Z",
-      "date_basis": "published",
-      "excerpt": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as previous premier Benjamin Netanyahu and his allies have sought to portray Israel's Palestinian citizens as an internal threat.",
-      "category": "world",
-      "language": "en"
-    },
-    {
       "id": "e2bd616c0b271bf7004f6eb4",
       "title": "Историка Юрия Дмитриева отправили в ШИЗО в мордовской колонии",
       "url": "https://zona.media/news/2026/12/30/dmitriyev-shizo",
@@ -31695,13 +31755,13 @@
     },
     {
       "id": "e38041b0760708c8b1aa42de",
-      "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
+      "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
       "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
       "original_url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
       "source": "guardian-world",
       "published_at": "2027-01-01T15:56:35Z",
       "date_basis": "published",
-      "excerpt": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 18 Palestinians officials in the devastated territory have said, in the bloodiest single day since the government of Gadi Eisenkot took power in Israel early last…",
+      "excerpt": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 20 Palestinians, officials in the devastated territory have said, in the bloodiest single day since the government of Gadi Eisenkot took power in Israel early last…",
       "category": "world",
       "language": "en"
     },
@@ -31920,18 +31980,6 @@
       "excerpt": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
       "category": "world",
       "language": "en"
-    },
-    {
-      "id": "e5151e6af05f1d7083db1fab",
-      "title": "ЦАХАЛ ликвидировал начальника штаба \"Хезболлах\" под Бейрутом",
-      "url": "https://www.dw.com/ru/цахал-ликвидировал-начальника-штаба-хезболлах-под-бейрутом/a-80299505?maca=rus-rss-ru-all-1126-rdf",
-      "original_url": "https://www.dw.com/ru/цахал-ликвидировал-начальника-штаба-хезболлах-под-бейрутом/a-80299505?maca=rus-rss-ru-all-1126-rdf",
-      "source": "dw-ru",
-      "published_at": "2026-12-27T07:10:00Z",
-      "date_basis": "updated",
-      "excerpt": "ЦАХАЛ впервые после смены правительства нанес удар с целью ликвидации высокопоставленного командира \"Хезболлах\". Шиитская группировка подтвердила гибель начальника военного штаба Билала Абу Иссы.",
-      "category": "russia-ukraine",
-      "language": "ru"
     },
     {
       "id": "e54ce4d7818d10de0e04f45f",
@@ -32258,6 +32306,18 @@
       "language": "en"
     },
     {
+      "id": "e7a716c38fb2ee784eb62e18",
+      "title": "'Salt sprinklers' pressure government",
+      "url": "https://www.bangkokpost.com/thailand/politics/3380450/salt-sprinklers-pressure-government",
+      "original_url": "https://www.bangkokpost.com/thailand/politics/3380450/salt-sprinklers-pressure-government",
+      "source": "bangkok-post",
+      "published_at": "2027-01-01T21:53:00Z",
+      "date_basis": "published",
+      "excerpt": "People's Party (PP) leader Natthaphong Ruengpanyawut has signalled plans to intensify scrutiny of the government this year, starting with legal action based on evidence presented during a recent no-confidence debate.",
+      "category": "southeast-asia",
+      "language": "en"
+    },
+    {
       "id": "e7c6f2d637bd7f344d2ee481",
       "title": "Deputy PM pays respects to Venerable Thích Thanh Dũng",
       "url": "https://vietnamnews.vn/society/1807458/deputy-pm-pays-respects-to-venerable-thich-thanh-dung.html",
@@ -32450,18 +32510,6 @@
       "language": "ru"
     },
     {
-      "id": "e9218c1cd716157a67db8c76",
-      "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
-      "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
-      "original_url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
-      "source": "al-jazeera",
-      "published_at": "2026-12-30T21:02:50Z",
-      "date_basis": "published",
-      "excerpt": "The Democrat's appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
-      "category": "world",
-      "language": "en"
-    },
-    {
       "id": "e93745bd5d91aedfb237f294",
       "title": "The best cars Ars Technica drove in 2026",
       "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
@@ -32510,18 +32558,6 @@
       "language": "en"
     },
     {
-      "id": "e95582fd7b7a930442db9353",
-      "title": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/29/nottingham-council-city-bankruptcy-cuts",
-      "original_url": "https://www.theguardian.com/uk-news/2026/dec/29/nottingham-council-city-bankruptcy-cuts",
-      "source": "guardian-world",
-      "published_at": "2026-12-29T16:00:02Z",
-      "date_basis": "published",
-      "excerpt": "Three years after council’s claim led to widespread cuts, revelation that financial projections were wrong has left residents horrified Des Conway recalls the moment Nottingham’s Labour-run city council decided to in effect declare itself bankrupt in November 2023. At the time, Conway, 68, had worked in the city’s…",
-      "category": "world",
-      "language": "en"
-    },
-    {
       "id": "e9a97a49f33c4521b1112c8f",
       "title": "Khao Yai elephant drops by for campsite buffet",
       "url": "https://www.bangkokpost.com/thailand/general/3380187/khao-yai-elephant-drops-by-for-campsite-buffet",
@@ -32567,18 +32603,6 @@
       "date_basis": "published",
       "excerpt": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
       "category": "world",
-      "language": "en"
-    },
-    {
-      "id": "e9dc1ba7b4cea1befeafaea1",
-      "title": "How Fitbits Have Changed From 2009 Vs 2026",
-      "url": "https://www.engadget.com/2352880/how-fitbit-changed-2007-vs-2026/",
-      "original_url": "https://www.engadget.com/2352880/how-fitbit-changed-2007-vs-2026/",
-      "source": "engadget",
-      "published_at": "2026-12-26T21:00:00Z",
-      "date_basis": "published",
-      "excerpt": "Since launching in 2009, Fitbit devices have become increasingly more advanced, providing users with new and more effective ways to track activity and vitals.",
-      "category": "technology",
       "language": "en"
     },
     {
@@ -32675,18 +32699,6 @@
       "date_basis": "published",
       "excerpt": "Ukraine's few active F-16s are some of its most effective defenses against Russian missiles and drones. A pair of ex-Norwegian jets might be the best-armed.",
       "category": "russia-ukraine",
-      "language": "en"
-    },
-    {
-      "id": "eabc803f7e5db44f72d10f8e",
-      "title": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
-      "url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
-      "original_url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
-      "source": "al-jazeera",
-      "published_at": "2026-12-30T17:42:11Z",
-      "date_basis": "published",
-      "excerpt": "The leader of the far-right Vox party has pledged its full support for the right-wing People’s Party's candidate.",
-      "category": "world",
       "language": "en"
     },
     {
@@ -33242,18 +33254,6 @@
       "language": "en"
     },
     {
-      "id": "eeb59c1e343f77baba4a9954",
-      "title": "Suspension of refugee family reunions cost my girl her life, says UK-based father",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/29/suspension-of-refugee-family-reunions-cost-my-girl-her-life-father",
-      "original_url": "https://www.theguardian.com/uk-news/2026/dec/29/suspension-of-refugee-family-reunions-cost-my-girl-her-life-father",
-      "source": "guardian-world",
-      "published_at": "2026-12-29T13:00:54Z",
-      "date_basis": "published",
-      "excerpt": "Exclusive: Hira, an 11-year-old Kurd, died after crossing the Channel on a small boat on 4 December The father of a girl who died after crossing the Channel in a small boat said she would definitely be alive today if refugee family reunion had not been suspended last year. It is the first death of an asylum seeker and…",
-      "category": "world",
-      "language": "en"
-    },
-    {
       "id": "eeb7c3f095185ad3acf56e9c",
       "title": "Cuba backlash at UN meeting puts distance between US and European allies",
       "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_campaign=rss&at_medium=RSS",
@@ -33446,6 +33446,18 @@
       "language": "et"
     },
     {
+      "id": "efef80035dcb41aaa2c64294",
+      "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+      "original_url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+      "source": "guardian-world",
+      "published_at": "2027-01-02T00:30:16Z",
+      "date_basis": "published",
+      "excerpt": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ Middle East crisis – latest updates Reaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of the aisle on Friday night, as Donald Trump confirmed a return to major operations after a…",
+      "category": "world",
+      "language": "en"
+    },
+    {
       "id": "f0163a9ded637702cb821985",
       "title": "India news: Race to find dozens missing under snow in Kashmir",
       "url": "https://www.dw.com/en/india-news-race-to-find-dozens-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-all-1573-rdf",
@@ -33526,6 +33538,18 @@
       "published_at": "2026-12-30T22:25:54Z",
       "date_basis": "published",
       "excerpt": "Khinshtein also reported damage to five apartment buildings and a private home. Emergency crews continued to clear the rubble, with regional authorities warning that more people could be trapped underneath.",
+      "category": "russia-ukraine",
+      "language": "en"
+    },
+    {
+      "id": "f0e17ff25c7a56fdf36e8238",
+      "title": "Hybrid warfare from Russia 'may intensify significantly' in 2027, Donald Tusk says",
+      "url": "https://kyivindependent.com/hybrid-warfare-from-russia-may-intensify-significantly-in-2027-donald-tusk-says/",
+      "original_url": "https://kyivindependent.com/hybrid-warfare-from-russia-may-intensify-significantly-in-2027-donald-tusk-says/",
+      "source": "kyiv-independent",
+      "published_at": "2027-01-01T20:10:34Z",
+      "date_basis": "published",
+      "excerpt": "\"Without a doubt, 2027 will be an exceptionally demanding year,\" Tusk said. \"Global chaos will persist. Pressure from Russia may intensify significantly.\"",
       "category": "russia-ukraine",
       "language": "en"
     },
@@ -33898,18 +33922,6 @@
       "published_at": "2026-12-28T13:11:36Z",
       "date_basis": "published",
       "excerpt": "Из тюрьмы в Баку освободили 23-летнего российского студента Дмитрия Федорова, осужденного по делу о хранении наркотиков, сообщила член Совета по правам человека Ева Меркачева.",
-      "category": "russia-ukraine",
-      "language": "ru"
-    },
-    {
-      "id": "f33b37b3811351d99dd8a4f6",
-      "title": "В \"красной зоне\" у оборонного завода в Сербии сбили дрон",
-      "url": "https://www.dw.com/ru/в-красной-зоне-у-оборонного-завода-в-сербии-сбили-дрон/a-80299805?maca=rus-rss-ru-all-1126-rdf",
-      "original_url": "https://www.dw.com/ru/в-красной-зоне-у-оборонного-завода-в-сербии-сбили-дрон/a-80299805?maca=rus-rss-ru-all-1126-rdf",
-      "source": "dw-ru",
-      "published_at": "2026-12-27T07:54:00Z",
-      "date_basis": "updated",
-      "excerpt": "Полиция прибыла на место происшествия, после того как у оборонного завода Prva iskra в поселке Барич под Белградом сбили БПЛА, сообщило издание Pink.rs. Власти Сербии пока не прокомментировали ситуацию.",
       "category": "russia-ukraine",
       "language": "ru"
     },
@@ -34334,6 +34346,18 @@
       "language": "en"
     },
     {
+      "id": "f5c542e12ad07c7c97b5d1cf",
+      "title": "Four Black Sea navies to meet in Istanbul as Russian drone strikes hit merchant ships",
+      "url": "https://euromaidanpress.com/2027/01/02/four-black-sea-navies-to-meet-in-istanbul-as-russian-drone-strikes-hit-merchant-ships/",
+      "original_url": "https://euromaidanpress.com/2027/01/02/four-black-sea-navies-to-meet-in-istanbul-as-russian-drone-strikes-hit-merchant-ships/",
+      "source": "euromaidan",
+      "published_at": "2027-01-01T23:00:00Z",
+      "date_basis": "published",
+      "excerpt": "Türkiye is to host the 7 January talks. Russian attacks killed 45 merchant sailors between July and mid-November, by one count.",
+      "category": "russia-ukraine",
+      "language": "en"
+    },
+    {
       "id": "f5d0a22e52d3758beafab9b4",
       "title": "Онлайн-бабушки",
       "url": "https://novayagazeta.eu/articles/2027/01/01/onlain-babushki",
@@ -34344,18 +34368,6 @@
       "excerpt": "Что делать, когда любимые люди уехали жить в другую страну? Со взрослыми общение поддерживать проще: звонки, переписки, видеоконференции. А как и о чём разговаривать с совсем маленькими детьми, чтобы сохранить связь? Москвичка Ксения столкнулась с этими вопросами, когда из-за войны релоцировали компанию, где работал…",
       "category": "russia-ukraine",
       "language": "ru"
-    },
-    {
-      "id": "f60a314d0c7ce77a2a684477",
-      "title": "Your Roku got some nifty new features in October 2026",
-      "url": "https://www.engadget.com/2352662/roku-new-features-october-2026/",
-      "original_url": "https://www.engadget.com/2352662/roku-new-features-october-2026/",
-      "source": "engadget",
-      "published_at": "2026-12-26T19:30:00Z",
-      "date_basis": "published",
-      "excerpt": "The update started rolling out widely this fall.",
-      "category": "technology",
-      "language": "en"
     },
     {
       "id": "f610b238f6e84df318ffc077",
@@ -34543,9 +34555,9 @@
       "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_campaign=rss&at_medium=RSS",
       "original_url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
       "source": "bbc-world",
-      "published_at": "2027-01-01T19:12:43Z",
+      "published_at": "2027-01-01T20:38:39Z",
       "date_basis": "published",
-      "excerpt": "The blast happened in the East Village neighbourhood at midday and could be heard blocks away.",
+      "excerpt": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
       "category": "world",
       "language": "en"
     },
@@ -34754,18 +34766,6 @@
       "language": "en"
     },
     {
-      "id": "f8bfda1009b81bd933b7049c",
-      "title": "What is the most powerful handheld PC in 2026?",
-      "url": "https://www.engadget.com/2352876/handheld-gaming-pc-most-powerful-2026/",
-      "original_url": "https://www.engadget.com/2352876/handheld-gaming-pc-most-powerful-2026/",
-      "source": "engadget",
-      "published_at": "2026-12-26T20:45:00Z",
-      "date_basis": "published",
-      "excerpt": "The most powerful handheld PC is here, but it comes with a hefty price tag. See how it compares to the PS5 Pro and whether the Steam Deck still wins.",
-      "category": "technology",
-      "language": "en"
-    },
-    {
       "id": "f8d49fd8d9b9aa353d3c37a3",
       "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
       "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
@@ -34946,6 +34946,18 @@
       "language": "en"
     },
     {
+      "id": "f97757c84af8ea906ff68a9f",
+      "title": "Several injured after truck explodes in New York",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+      "original_url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+      "source": "al-jazeera",
+      "published_at": "2027-01-01T21:49:52Z",
+      "date_basis": "published",
+      "excerpt": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
+      "category": "world",
+      "language": "en"
+    },
+    {
       "id": "f977e75580d67ac424d944d5",
       "title": "South Korea to send no children abroad for first time in 70 years",
       "url": "https://e.vnexpress.net/news/news/south-korea-to-send-no-children-abroad-for-first-time-in-70-years-5161478.html",
@@ -34978,18 +34990,6 @@
       "published_at": "2026-12-30T17:27:23Z",
       "date_basis": "published",
       "excerpt": "As drone attacks become an increasingly serious threat on the battlefield, Russian and Ukrainian forces are moving underground, building artillery positions, training camps and field hospitals deep beneath the earth's surface to protect troops and military operations. Loïc Chalavon and Yuka Royer report.",
-      "category": "world",
-      "language": "en"
-    },
-    {
-      "id": "f98f8fe78bc0b391a030f604",
-      "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
-      "original_url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
-      "source": "al-jazeera",
-      "published_at": "2026-12-30T19:21:54Z",
-      "date_basis": "published",
-      "excerpt": "Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.",
       "category": "world",
       "language": "en"
     },
@@ -35111,6 +35111,18 @@
       "date_basis": "published",
       "excerpt": "One survivor was recovered after the plane came down on Monday, authorities say.",
       "category": "world",
+      "language": "en"
+    },
+    {
+      "id": "fa2cf5f96581b055d35e6e5d",
+      "title": "Thailand weather today, 2 January: thundershowers in 5 provinces",
+      "url": "https://thethaiger.com/hot-news/weather/thailand-weather-today-2-january-2027",
+      "original_url": "https://thethaiger.com/hot-news/weather/thailand-weather-today-2-january-2027",
+      "source": "thaiger",
+      "published_at": "2027-01-01T23:30:34Z",
+      "date_basis": "published",
+      "excerpt": "TMD's bulletin of 02 January 2027 expects thundershowers in 5 provinces. Bangkok: partly cloudy with windy and slight drop in temperature, 22-35°C. Forecast window 06:00 Today To 06:00 Tomorrow. The story Thailand weather today, 2 January: thundershowers in 5 provinces as seen on Thaiger News.",
+      "category": "southeast-asia",
       "language": "en"
     },
     {
@@ -35651,18 +35663,6 @@
       "date_basis": "published",
       "excerpt": "The government will launch a Thai online marketplace charging small businesses a commission of just 5%, offering an alternative to foreign platforms where fees and other charges can add up to 37%.",
       "category": "southeast-asia",
-      "language": "en"
-    },
-    {
-      "id": "fd5e933690f49fd9f805383d",
-      "title": "Russian drone violates Polish airspace before crashing, officials say",
-      "url": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
-      "original_url": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
-      "source": "kyiv-independent",
-      "published_at": "2026-12-26T20:18:39Z",
-      "date_basis": "published",
-      "excerpt": "According to Poland's Operational Command, a Russian unmanned aerial vehicle (UAV) entered Polish airspace, likely as a result of \"electronic warfare measures\" implemented by Ukrainian air defenses as Russian drones attacked cities across the nation.",
-      "category": "russia-ukraine",
       "language": "en"
     },
     {
