@@ -1,30 +1,30 @@
 {
-  "last_successful_refresh": "2027-01-02T01:16:31Z",
-  "successful_sources": 44,
+  "last_successful_refresh": "2027-01-02T07:50:09Z",
+  "successful_sources": 47,
   "article_counts": {
-    "world": 873,
-    "russia-ukraine": 954,
-    "southeast-asia": 412,
-    "technology": 349,
-    "estonia": 412
+    "russia-ukraine": 952,
+    "world": 874,
+    "southeast-asia": 414,
+    "estonia": 416,
+    "technology": 344
   },
   "sources": [
     {
       "id": "al-jazeera",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 25,
       "recent_articles": 25,
-      "latest_article": "2027-01-02T00:55:24Z",
+      "latest_article": "2027-01-02T07:13:47Z",
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "ars",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 20,
@@ -33,50 +33,50 @@
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "bangkok-post",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 10,
       "recent_articles": 10,
-      "latest_article": "2027-01-01T23:00:00Z",
+      "latest_article": "2027-01-02T06:05:00Z",
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://www.bangkokpost.com/rss/data/topstories.xml",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "bbc-ru",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 34,
-      "recent_articles": 27,
-      "latest_article": "2027-01-02T00:55:13Z",
+      "recent_articles": 28,
+      "latest_article": "2027-01-02T05:36:10Z",
       "skipped_dates": 2,
       "feed_format": "rss20",
       "final_feed_url": "https://feeds.bbci.co.uk/russian/rss.xml",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "bbc-world",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 41,
       "recent_articles": 41,
-      "latest_article": "2027-01-01T23:42:46Z",
+      "latest_article": "2027-01-02T07:48:16Z",
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "cambodia-investment-review",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 10,
@@ -85,11 +85,11 @@
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://cambodiainvestmentreview.com/feed/",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "cbc-world",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 20,
@@ -98,37 +98,37 @@
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://www.cbc.ca/webfeed/rss/rss-world",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "cna-asia",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
-      "parsed_entries": 16,
-      "recent_articles": 7,
+      "parsed_entries": 10,
+      "recent_articles": 5,
       "latest_article": "2027-01-01T22:00:00Z",
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6511",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "coindesk",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 15,
       "recent_articles": 15,
-      "latest_article": "2027-01-01T16:13:16Z",
+      "latest_article": "2027-01-02T02:25:08Z",
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "conversation",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 50,
@@ -137,11 +137,11 @@
       "skipped_dates": 0,
       "feed_format": "atom10",
       "final_feed_url": "https://theconversation.com/global/articles.atom",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "decoder",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 10,
@@ -150,11 +150,11 @@
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://the-decoder.com/feed/",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "decrypt",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 33,
@@ -163,84 +163,102 @@
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://decrypt.co/feed",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "dw-en",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 108,
       "recent_articles": 43,
-      "latest_article": "2027-01-01T23:52:00Z",
+      "latest_article": "2027-01-02T05:35:00Z",
       "skipped_dates": 0,
       "feed_format": "rss10",
       "final_feed_url": "https://rss.dw.com/rdf/rss-en-all",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "dw-ru",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 75,
       "recent_articles": 31,
-      "latest_article": "2027-01-01T23:16:00Z",
+      "latest_article": "2027-01-02T07:02:00Z",
       "skipped_dates": 0,
       "feed_format": "rss10",
       "final_feed_url": "https://rss.dw.com/rdf/rss-ru-all",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "engadget",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 20,
       "recent_articles": 20,
-      "latest_article": "2027-01-01T22:36:00Z",
+      "latest_article": "2027-01-02T01:39:00Z",
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://www.engadget.com/rss.xml",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "err-en",
-      "checked_at": "2027-01-02T01:16:31Z",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 520: <none>",
-      "last_success": "2027-01-01T20:00:26Z"
-    },
-    {
-      "id": "err-novaator",
-      "checked_at": "2027-01-02T01:16:31Z",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 403: Forbidden",
-      "last_success": "2027-01-01T20:00:26Z"
-    },
-    {
-      "id": "err-sport",
-      "checked_at": "2027-01-02T01:16:31Z",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 520: <none>",
-      "last_success": "2027-01-01T20:00:26Z"
-    },
-    {
-      "id": "err-uudised",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 50,
       "recent_articles": 50,
-      "latest_article": "2027-01-01T20:41:00Z",
+      "latest_article": "2027-01-02T07:29:00Z",
+      "skipped_dates": 0,
+      "feed_format": "rss20",
+      "final_feed_url": "https://news.err.ee/rss",
+      "last_success": "2027-01-02T07:50:09Z"
+    },
+    {
+      "id": "err-novaator",
+      "checked_at": "2027-01-02T07:50:09Z",
+      "status": "ok",
+      "http_status": 200,
+      "parsed_entries": 50,
+      "recent_articles": 16,
+      "latest_article": "2026-12-31T10:58:00Z",
+      "skipped_dates": 0,
+      "feed_format": "rss20",
+      "final_feed_url": "https://novaator.err.ee/rss",
+      "last_success": "2027-01-02T07:50:09Z"
+    },
+    {
+      "id": "err-sport",
+      "checked_at": "2027-01-02T07:50:09Z",
+      "status": "ok",
+      "http_status": 200,
+      "parsed_entries": 50,
+      "recent_articles": 50,
+      "latest_article": "2027-01-02T07:47:00Z",
+      "skipped_dates": 0,
+      "feed_format": "rss20",
+      "final_feed_url": "https://sport.err.ee/rss",
+      "last_success": "2027-01-02T07:50:09Z"
+    },
+    {
+      "id": "err-uudised",
+      "checked_at": "2027-01-02T07:50:09Z",
+      "status": "ok",
+      "http_status": 200,
+      "parsed_entries": 50,
+      "recent_articles": 50,
+      "latest_article": "2027-01-02T07:47:00Z",
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://www.err.ee/rss",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "estonian-world",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 20,
@@ -249,11 +267,11 @@
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://estonianworld.com/feed/",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "euromaidan",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 29,
@@ -262,37 +280,37 @@
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://euromaidanpress.com/feed/",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "france24",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 24,
       "recent_articles": 24,
-      "latest_article": "2027-01-01T21:59:01Z",
+      "latest_article": "2027-01-02T04:41:36Z",
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://www.france24.com/en/rss",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "guardian-world",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 45,
       "recent_articles": 45,
-      "latest_article": "2027-01-02T01:08:23Z",
+      "latest_article": "2027-01-02T07:27:53Z",
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://www.theguardian.com/world/rss",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "hugging-face",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 100,
@@ -301,24 +319,24 @@
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://huggingface.co/blog/feed.xml",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "ieee",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 30,
-      "recent_articles": 10,
-      "latest_article": "2026-12-31T19:00:02Z",
+      "recent_articles": 11,
+      "latest_article": "2027-01-01T14:00:02Z",
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://spectrum.ieee.org/feeds/feed.rss",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "irrawaddy",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 10,
@@ -327,11 +345,11 @@
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://www.irrawaddy.com/feed",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "istories",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 30,
@@ -340,37 +358,37 @@
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://istories.media/rss/all.xml",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "khaosod-en",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 5,
       "recent_articles": 5,
-      "latest_article": "2027-01-01T14:23:24Z",
+      "latest_article": "2027-01-02T07:47:29Z",
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://www.khaosodenglish.com/feed/",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "kyiv-independent",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 15,
       "recent_articles": 15,
-      "latest_article": "2027-01-01T23:20:00Z",
+      "latest_article": "2027-01-02T07:10:47Z",
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://kyivindependent.com/news-archive/rss/",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "laotian-times",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 13,
@@ -379,11 +397,11 @@
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://laotiantimes.com/category/allnews/feed/",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "mediazona",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 50,
@@ -392,24 +410,24 @@
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://zona.media/rss",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "meduza",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 30,
       "recent_articles": 30,
-      "latest_article": "2027-01-01T23:27:12Z",
+      "latest_article": "2027-01-02T07:07:10Z",
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://meduza.io/rss/all",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "mit-ai",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 50,
@@ -418,11 +436,11 @@
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "moscow-times",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 50,
@@ -431,11 +449,11 @@
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://www.themoscowtimes.com/rss/news",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "muurileht",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 100,
@@ -444,50 +462,50 @@
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://www.muurileht.ee/feed/",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "novaya-europe",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 100,
       "recent_articles": 100,
-      "latest_article": "2027-01-01T23:28:04Z",
+      "latest_article": "2027-01-02T07:50:03Z",
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://novayagazeta.eu/feed/rss",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "npr-world",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 10,
       "recent_articles": 10,
-      "latest_article": "2027-01-01T23:48:46Z",
+      "latest_article": "2027-01-02T03:38:24Z",
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://feeds.npr.org/1004/rss.xml",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "pbs-world",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 20,
       "recent_articles": 20,
-      "latest_article": "2027-01-02T00:30:24Z",
+      "latest_article": "2027-01-02T02:25:34Z",
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://www.pbs.org/newshour/feeds/rss/world",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "register",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 50,
@@ -496,11 +514,11 @@
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://api.theregister.com/api/v1/article?orderBy=published&site_id=2&remapper=rss&content=node",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "rest-of-world",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 12,
@@ -509,11 +527,11 @@
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://restofworld.org/feed/latest",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "sirp",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "stale",
       "http_status": 200,
       "parsed_entries": 100,
@@ -526,7 +544,7 @@
     },
     {
       "id": "techcrunch-ai",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 20,
@@ -535,11 +553,11 @@
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "thai-enquirer",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 10,
@@ -548,37 +566,37 @@
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://www.thaienquirer.com/feed/",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "thaiger",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 10,
       "recent_articles": 10,
-      "latest_article": "2027-01-02T00:00:00Z",
+      "latest_article": "2027-01-02T07:25:00Z",
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://thethaiger.com/feed",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "ukrinform",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 30,
       "recent_articles": 30,
-      "latest_article": "2027-01-02T00:25:00Z",
+      "latest_article": "2027-01-02T07:14:00Z",
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://www.ukrinform.net/rss/block-lastnews",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "verge",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 10,
@@ -587,33 +605,33 @@
       "skipped_dates": 0,
       "feed_format": "atom10",
       "final_feed_url": "https://www.theverge.com/rss/index.xml",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "vietnam-news",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 20,
       "recent_articles": 20,
-      "latest_article": "2027-01-01T00:00:00Z",
+      "latest_article": "2027-01-02T03:10:48Z",
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://vietnamnews.vn/rss/society.rss",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     },
     {
       "id": "vnexpress-en",
-      "checked_at": "2027-01-02T01:16:31Z",
+      "checked_at": "2027-01-02T07:50:09Z",
       "status": "ok",
       "http_status": 200,
       "parsed_entries": 60,
       "recent_articles": 60,
-      "latest_article": "2027-01-02T00:15:56Z",
+      "latest_article": "2027-01-02T06:33:16Z",
       "skipped_dates": 0,
       "feed_format": "rss20",
       "final_feed_url": "https://e.vnexpress.net/rss/news.rss",
-      "last_success": "2027-01-02T01:16:31Z"
+      "last_success": "2027-01-02T07:50:09Z"
     }
   ]
 }
